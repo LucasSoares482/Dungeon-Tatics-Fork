@@ -1,0 +1,43 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:tools/ducttape"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "minecraft:anvil"
+            }
+        },
+        "has_anvil": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:anvil"
+                    }
+                ]
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:slime_ball"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_anvil",
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

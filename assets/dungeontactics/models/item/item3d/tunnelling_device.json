@@ -1,0 +1,99 @@
+{
+    "textures": {
+        "texture": "dungeontactics:items/items3d/tunnelling_device"
+    },
+    "display": {
+        "gui": {
+            "rotation": [ 35, 80, 0 ],
+            "translation": [ 0, 0, 0 ],
+            "scale": [ 1.3, 1.3, 1.3 ]
+        },
+        "thirdperson_righthand": {
+            "rotation": [ 0, 0, -90 ],
+            "translation": [ 0, -2.0, 1.0 ],
+            "scale": [ 1.1, 1.1, 1.1 ]
+        },
+        "thirdperson_lefthand": {
+            "rotation": [ 0, 0, -90 ],
+            "translation": [ 0, -2.0, 0 ],
+            "scale": [ 1.1, 1.1, 1.1 ]
+        },
+        "firstperson_righthand": {
+            "rotation": [ 20, 0, 0 ],
+            "translation": [ 0, 2.2, 0],
+            "scale": [ 1.0, 1.0, 1.0 ]
+
+        },
+        "firstperson_lefthand": {
+            "rotation": [ 20, 0, 0 ],
+            "translation": [ 0, 2.2, 0],
+            "scale": [ 1.0, 1.0, 1.0 ]
+        }
+    },
+    "elements": [
+        {
+            "name": "Glove",
+            "from": [ 6, 6, 6 ], 
+            "to": [ 10, 10, 11 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 6, 6, 10, 10 ] },
+                "east": { "texture": "#texture", "uv": [ 1, 6, 6, 10 ] },
+                "south": { "texture": "#texture", "uv": [ 1, 11, 5, 15 ] },
+                "west": { "texture": "#texture", "uv": [ 10, 6, 15, 10 ] },
+                "up": { "texture": "#texture", "uv": [ 6, 1, 10, 6 ], "rotation": 180 },
+                "down": { "texture": "#texture", "uv": [ 6, 10, 10, 15 ] }
+            }
+        },
+        {
+            "name": "Striker",
+            "from": [ 7.5, 10, 9 ], 
+            "to": [ 8.5, 11, 11 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 0, 1, 1 ] },
+                "east": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ], "rotation": 180 },
+                "south": { "texture": "#texture", "uv": [ 1, 0, 2, 1 ] },
+                "west": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ] },
+                "up": { "texture": "#texture", "uv": [ 2, 0, 3, 2 ] }
+            }
+        },
+        {
+            "name": "Striker",
+            "from": [ 7.5, 11, 8 ], 
+            "to": [ 8.5, 12, 10 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 0, 1, 1 ] },
+                "east": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ], "rotation": 180 },
+                "south": { "texture": "#texture", "uv": [ 1, 0, 2, 1 ] },
+                "west": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ] },
+                "up": { "texture": "#texture", "uv": [ 2, 0, 3, 2 ] },
+                "down": { "texture": "#texture", "uv": [ 4, 0, 5, 2 ] }
+            }
+        },
+        {
+            "name": "Striker",
+            "from": [ 5.5, 8, 5 ], 
+            "to": [ 6.5, 9, 7 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 0, 1, 1 ] },
+                "east": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ], "rotation": 180 },
+                "south": { "texture": "#texture", "uv": [ 1, 0, 2, 1 ] },
+                "west": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ] },
+                "up": { "texture": "#texture", "uv": [ 3, 0, 4, 2 ] },
+                "down": { "texture": "#texture", "uv": [ 3, 0, 4, 2 ] }
+            }
+        },
+        {
+            "name": "Striker",
+            "from": [ 9.5, 8, 5 ], 
+            "to": [ 10.5, 9, 7 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 0, 1, 1 ] },
+                "east": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ], "rotation": 180 },
+                "south": { "texture": "#texture", "uv": [ 1, 0, 2, 1 ] },
+                "west": { "texture": "#texture", "uv": [ 1, 0, 3, 1 ] },
+                "up": { "texture": "#texture", "uv": [ 3, 0, 4, 2 ] },
+                "down": { "texture": "#texture", "uv": [ 3, 0, 4, 2 ] }
+            }
+        }
+    ]
+}

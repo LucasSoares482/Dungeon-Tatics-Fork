@@ -1,0 +1,36 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:misc/cushions/cushion_white",
+            "dungeontactics:misc/cushions/cushion_light_grey",
+            "dungeontactics:misc/cushions/cushion_grey",
+            "dungeontactics:misc/cushions/cushion_black",
+            "dungeontactics:misc/cushions/cushion_pink",
+            "dungeontactics:misc/cushions/cushion_red",
+            "dungeontactics:misc/cushions/cushion_orange",
+            "dungeontactics:misc/cushions/cushion_yellow",
+            "dungeontactics:misc/cushions/cushion_lime",
+            "dungeontactics:misc/cushions/cushion_green",
+            "dungeontactics:misc/cushions/cushion_light_blue",
+            "dungeontactics:misc/cushions/cushion_blue",
+            "dungeontactics:misc/cushions/cushion_cyan",
+            "dungeontactics:misc/cushions/cushion_magenta",
+            "dungeontactics:misc/cushions/cushion_purple",
+            "dungeontactics:misc/cushions/cushion_brown"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "minecraft:white_carpet"
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "NN",
+        "NN"
+    ],
+    "key": {
+        "N": {
+            "type": "forge:ore_dict",
+            "ore": "nuggetIron"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:ironlinks",
+        "count": 1
+    }
+}

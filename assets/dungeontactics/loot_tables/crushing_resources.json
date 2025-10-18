@@ -1,0 +1,28 @@
+{
+    "pools": [
+        {
+            "name": "ore",
+            "rolls": {
+                "min": 0,
+                "max": 2
+            },
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "minecraft:flint",
+                    "weight": 10
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:redstone",
+                    "weight": 10
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:iron_cluster",
+                    "weight": 5
+                }
+            ]
+        }
+    ]
+}

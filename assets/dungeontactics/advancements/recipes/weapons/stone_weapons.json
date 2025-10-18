@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/stone_hammer_right",
+            "dungeontactics:weapons/stone_club_right",
+            "dungeontactics:weapons/stone_battleaxe_right",
+            "dungeontactics:weapons/stone_glaive",
+            "dungeontactics:weapons/stone_cutlass_right",
+            "dungeontactics:weapons/stone_knife",
+            "dungeontactics:weapons/stone_cestus",
+            "dungeontactics:weapons/stone_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/stone_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:cobblestone"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,25 @@
+[
+	{
+		"version":		"DT-0.16.9",
+        "changes":	    *minor bugfixes
+        				+Dispensers can now be used to place blocks (Config to disable)
+        				+Added ability to right-click fences to vault over
+        					-'Only' works on two high fences
+							-Needs three blocks above to be clear
+        				+Added Mystery Loot Bag
+        					-Picks from a loot table of different pools
+        					-Configurable through.json file
+        				+Quick Start Loot Bag
+        					-Creative 'only' item
+        					-Intended to give a selection of early-game items, to skip some grind
+        					-Configurable through.json file
+        				*Tweaked cost of Trinket Ring effects
+        				+Added config for chance that Spell Scroll will break on use
+        				+Added config for spell scroll cast cost
+        				*Fixed Portable Tunnelling Device with Smelting
+        				*Sunder spell is now less effective against boss mobs
+        				*Spell scroll cooldown is now tied to the cost of the spell (this does take Mage Affinity into account)
+        				*Fixed Soulgems/Brazier crash
+        				*Cleanup before 1.15.2
+	}
+]

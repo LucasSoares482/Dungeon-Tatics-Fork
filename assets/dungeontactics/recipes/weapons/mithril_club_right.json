@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "mithril_club",
+    "pattern": [
+        " I ",
+        " SI",
+        "S  "
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:mithril_club",
+        "count": 1
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:tools/pistonglove_left",
+            "dungeontactics:tools/pistonglove_sticky_left"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "minecraft:piston"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:piston"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

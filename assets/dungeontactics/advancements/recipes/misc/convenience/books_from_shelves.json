@@ -1,0 +1,43 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:misc/convenience/books_from_shelves"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:misc/convenience/books_from_shelves"
+            }
+        },
+        "has_book": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:book"
+                    }
+                ]
+            }
+        },
+        "has_bookshelf": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:bookshelf"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_recipe",
+            "has_book",
+            "has_bookshelf"
+        ]
+    ]
+}

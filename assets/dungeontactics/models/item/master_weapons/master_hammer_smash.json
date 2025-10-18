@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_hammer",
+    "textures": {
+        "layer0": "dungeontactics:items/master_weapons/master_hammer_smash"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "powered_fence",
+    "ingredients": [
+        {
+            "item": "minecraft:iron_bars"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustRedstone"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:powered_bars",
+        "count": 1
+    }
+}

@@ -1,0 +1,717 @@
+{
+  "pegbeard/dungeontactics/DungeonTactics": {
+    "name": "pegbeard/dungeontactics/DungeonTactics",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod;",
+        "target": "pegbeard/dungeontactics/DungeonTactics",
+        "values": {
+          "acceptedMinecraftVersions": {
+            "value": "[1.12.2]"
+          },
+          "modid": {
+            "value": "dungeontactics"
+          },
+          "name": {
+            "value": "DungeonTactics"
+          },
+          "version": {
+            "value": "DT-0.16.9"
+          }
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$Instance;",
+        "target": "INSTANCE",
+        "value": {
+          "value": "dungeontactics"
+        }
+      },
+      {
+        "type": "FIELD",
+        "name": "Lnet/minecraftforge/fml/common/SidedProxy;",
+        "target": "proxy",
+        "values": {
+          "clientSide": {
+            "value": "pegbeard.dungeontactics.proxy.ClientProxy"
+          },
+          "serverSide": {
+            "value": "pegbeard.dungeontactics.proxy.ServerProxy"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "preInitialize(Lnet/minecraftforge/fml/common/event/FMLPreInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "initialize(Lnet/minecraftforge/fml/common/event/FMLInitializationEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventHandler;",
+        "target": "postInitialization(Lnet/minecraftforge/fml/common/event/FMLPostInitializationEvent;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTBarrel$EnumType": {
+    "name": "pegbeard/dungeontactics/blocks/DTBarrel$EnumType",
+    "interfaces": [
+      "net/minecraft/util/IStringSerializable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTBrazier": {
+    "name": "pegbeard/dungeontactics/blocks/DTBrazier",
+    "interfaces": [
+      "net/minecraft/block/ITileEntityProvider"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTBushCherryBomb": {
+    "name": "pegbeard/dungeontactics/blocks/DTBushCherryBomb",
+    "interfaces": [
+      "net/minecraft/block/IGrowable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTBushGeneric": {
+    "name": "pegbeard/dungeontactics/blocks/DTBushGeneric",
+    "interfaces": [
+      "net/minecraft/block/IGrowable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTBushGlowcurrent": {
+    "name": "pegbeard/dungeontactics/blocks/DTBushGlowcurrent",
+    "interfaces": [
+      "net/minecraft/block/IGrowable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTBushIncindiberry": {
+    "name": "pegbeard/dungeontactics/blocks/DTBushIncindiberry",
+    "interfaces": [
+      "net/minecraft/block/IGrowable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTFanBlock": {
+    "name": "pegbeard/dungeontactics/blocks/DTFanBlock",
+    "interfaces": [
+      "net/minecraft/block/ITileEntityProvider"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTFlamerBlock": {
+    "name": "pegbeard/dungeontactics/blocks/DTFlamerBlock",
+    "interfaces": [
+      "net/minecraft/block/ITileEntityProvider"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTLantern": {
+    "name": "pegbeard/dungeontactics/blocks/DTLantern",
+    "interfaces": [
+      "net/minecraft/block/ITileEntityProvider"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/DTRadio": {
+    "name": "pegbeard/dungeontactics/blocks/DTRadio",
+    "interfaces": [
+      "net/minecraft/block/ITileEntityProvider"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/tileentities/DTBarrelTile": {
+    "name": "pegbeard/dungeontactics/blocks/tileentities/DTBarrelTile",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/tileentities/DTBrazierTile": {
+    "name": "pegbeard/dungeontactics/blocks/tileentities/DTBrazierTile",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/tileentities/DTFanTile": {
+    "name": "pegbeard/dungeontactics/blocks/tileentities/DTFanTile",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/tileentities/DTFlamerTile": {
+    "name": "pegbeard/dungeontactics/blocks/tileentities/DTFlamerTile",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "pegbeard/dungeontactics/blocks/tileentities/DTLanternTile": {
+    "name": "pegbeard/dungeontactics/blocks/tileentities/DTLanternTile",
+    "interfaces": [
+      "net/minecraft/util/ITickable"
+    ]
+  },
+  "pegbeard/dungeontactics/entities/projectiles/DTThrowableGeneric": {
+    "name": "pegbeard/dungeontactics/entities/projectiles/DTThrowableGeneric",
+    "interfaces": [
+      "net/minecraft/entity/IProjectile"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTAchievements": {
+    "name": "pegbeard/dungeontactics/handlers/DTAchievements",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "pegbeard/dungeontactics/handlers/DTAchievements",
+        "value": {
+          "value": "dungeontactics"
+        }
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTBlocks": {
+    "name": "pegbeard/dungeontactics/handlers/DTBlocks",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "pegbeard/dungeontactics/handlers/DTBlocks",
+        "value": {
+          "value": "dungeontactics"
+        }
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTBlocks$RegistrationHandler": {
+    "name": "pegbeard/dungeontactics/handlers/DTBlocks$RegistrationHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "pegbeard/dungeontactics/handlers/DTBlocks$RegistrationHandler",
+        "values": {
+          "modid": {
+            "value": "dungeontactics"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerItemBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTConfigHandler": {
+    "name": "pegbeard/dungeontactics/handlers/DTConfigHandler",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onConfigChangedEvent(Lnet/minecraftforge/fml/client/event/ConfigChangedEvent$OnConfigChangedEvent;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTEffects": {
+    "name": "pegbeard/dungeontactics/handlers/DTEffects",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "pegbeard/dungeontactics/handlers/DTEffects",
+        "value": {
+          "value": "dungeontactics"
+        }
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTEventHandler": {
+    "name": "pegbeard/dungeontactics/handlers/DTEventHandler",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onPlayerInteract(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onEntityInteract(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$EntityInteract;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onLivingUpdate(Lnet/minecraftforge/event/entity/living/LivingEvent$LivingUpdateEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "livingAttack(Lnet/minecraftforge/event/entity/living/LivingAttackEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "livingHurt(Lnet/minecraftforge/event/entity/living/LivingHurtEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onEntityDeath(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "repairAtAnvil(Lnet/minecraftforge/event/entity/player/AnvilRepairEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onItemPickUp(Lnet/minecraftforge/event/entity/player/EntityItemPickupEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onRightClickItem(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onUseItemFinish(Lnet/minecraftforge/event/entity/living/LivingEntityUseItemEvent$Finish;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onUseBonemeal(Lnet/minecraftforge/event/entity/player/BonemealEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onJoinWorld(Lnet/minecraftforge/event/entity/EntityJoinWorldEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onLivingDrops(Lnet/minecraftforge/event/entity/living/LivingDropsEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onBlockBreak(Lnet/minecraftforge/event/world/BlockEvent$BreakEvent;)V"
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "onBlockHarvested(Lnet/minecraftforge/event/world/BlockEvent$HarvestDropsEvent;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTItems": {
+    "name": "pegbeard/dungeontactics/handlers/DTItems",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "pegbeard/dungeontactics/handlers/DTItems",
+        "value": {
+          "value": "dungeontactics"
+        }
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTItems$RegistrationHandler": {
+    "name": "pegbeard/dungeontactics/handlers/DTItems$RegistrationHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "pegbeard/dungeontactics/handlers/DTItems$RegistrationHandler",
+        "values": {
+          "modid": {
+            "value": "dungeontactics"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerItems(Lnet/minecraftforge/event/RegistryEvent$Register;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTLoots": {
+    "name": "pegbeard/dungeontactics/handlers/DTLoots",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "lootLoad(Lnet/minecraftforge/event/LootTableLoadEvent;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTOreDict": {
+    "name": "pegbeard/dungeontactics/handlers/DTOreDict",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "pegbeard/dungeontactics/handlers/DTOreDict",
+        "value": {
+          "value": "dungeontactics"
+        }
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTRecipes": {
+    "name": "pegbeard/dungeontactics/handlers/DTRecipes",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/registry/GameRegistry$ObjectHolder;",
+        "target": "pegbeard/dungeontactics/handlers/DTRecipes",
+        "value": {
+          "value": "dungeontactics"
+        }
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTRecipes$RegistrationHandler": {
+    "name": "pegbeard/dungeontactics/handlers/DTRecipes$RegistrationHandler",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "pegbeard/dungeontactics/handlers/DTRecipes$RegistrationHandler",
+        "values": {
+          "modid": {
+            "value": "dungeontactics"
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "removeRecipes(Lnet/minecraftforge/event/RegistryEvent$Register;)V",
+        "values": {
+          "priority": {
+            "type": "ENUM",
+            "value": "Lnet/minecraftforge/fml/common/eventhandler/EventPriority;/LOWEST"
+          }
+        }
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/DTWorldGen": {
+    "name": "pegbeard/dungeontactics/handlers/DTWorldGen",
+    "interfaces": [
+      "net/minecraftforge/fml/common/IWorldGenerator"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/Util/DTDummyRecipe": {
+    "name": "pegbeard/dungeontactics/handlers/Util/DTDummyRecipe",
+    "interfaces": [
+      "net/minecraft/item/crafting/IRecipe"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/client/DTGuiProxy": {
+    "name": "pegbeard/dungeontactics/handlers/client/DTGuiProxy",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/IGuiHandler"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/client/DTRenderRegister": {
+    "name": "pegbeard/dungeontactics/handlers/client/DTRenderRegister",
+    "annotations": [
+      {
+        "type": "CLASS",
+        "name": "Lnet/minecraftforge/fml/common/Mod$EventBusSubscriber;",
+        "target": "pegbeard/dungeontactics/handlers/client/DTRenderRegister",
+        "values": {
+          "modid": {
+            "value": "dungeontactics"
+          },
+          "value": {
+            "type": "ENUM",
+            "values": [
+              "Lnet/minecraftforge/fml/relauncher/Side;/CLIENT"
+            ]
+          }
+        }
+      },
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "registerAllModels(Lnet/minecraftforge/client/event/ModelRegistryEvent;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/client/DTRenderRegister$EntityRenderFactory": {
+    "name": "pegbeard/dungeontactics/handlers/client/DTRenderRegister$EntityRenderFactory",
+    "interfaces": [
+      "net/minecraftforge/fml/client/registry/IRenderFactory"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseAutomation": {
+    "name": "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseAutomation",
+    "interfaces": [
+      "net/minecraft/dispenser/IBehaviorDispenseItem"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseBlocks": {
+    "name": "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseBlocks",
+    "interfaces": [
+      "net/minecraft/dispenser/IBehaviorDispenseItem"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseMelee": {
+    "name": "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseMelee",
+    "interfaces": [
+      "net/minecraft/dispenser/IBehaviorDispenseItem"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispensePowderKeg": {
+    "name": "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispensePowderKeg",
+    "interfaces": [
+      "net/minecraft/dispenser/IBehaviorDispenseItem"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseThrowable": {
+    "name": "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseThrowable",
+    "interfaces": [
+      "net/minecraft/dispenser/IBehaviorDispenseItem"
+    ]
+  },
+  "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseTunneler": {
+    "name": "pegbeard/dungeontactics/handlers/dispenserbehavior/DTDispenseTunneler",
+    "interfaces": [
+      "net/minecraft/dispenser/IBehaviorDispenseItem"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTArmourMobility": {
+    "name": "pegbeard/dungeontactics/items/DTArmourMobility",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "livingFall(Lnet/minecraftforge/event/entity/living/LivingFallEvent;)V"
+      }
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTArmourPlate": {
+    "name": "pegbeard/dungeontactics/items/DTArmourPlate",
+    "interfaces": [
+      "net/minecraftforge/common/ISpecialArmor"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTArmourSpecial": {
+    "name": "pegbeard/dungeontactics/items/DTArmourSpecial",
+    "interfaces": [
+      "net/minecraftforge/common/ISpecialArmor"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTCestus": {
+    "name": "pegbeard/dungeontactics/items/DTCestus",
+    "interfaces": [
+      "pegbeard/dungeontactics/handlers/IExtendedReach"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTCutlass$1": {
+    "name": "pegbeard/dungeontactics/items/DTCutlass$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTGlaive": {
+    "name": "pegbeard/dungeontactics/items/DTGlaive",
+    "interfaces": [
+      "pegbeard/dungeontactics/handlers/IExtendedReach"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTKnife": {
+    "name": "pegbeard/dungeontactics/items/DTKnife",
+    "interfaces": [
+      "pegbeard/dungeontactics/handlers/IExtendedReach"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTPotshot$1": {
+    "name": "pegbeard/dungeontactics/items/DTPotshot$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTPotshot$2": {
+    "name": "pegbeard/dungeontactics/items/DTPotshot$2",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTShield$1": {
+    "name": "pegbeard/dungeontactics/items/DTShield$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTSlingShot$1": {
+    "name": "pegbeard/dungeontactics/items/DTSlingShot$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTSlingShot$2": {
+    "name": "pegbeard/dungeontactics/items/DTSlingShot$2",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/DTTrinkets$1": {
+    "name": "pegbeard/dungeontactics/items/DTTrinkets$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/master/DTMasterCestus": {
+    "name": "pegbeard/dungeontactics/items/master/DTMasterCestus",
+    "interfaces": [
+      "pegbeard/dungeontactics/handlers/IExtendedReach"
+    ]
+  },
+  "pegbeard/dungeontactics/items/master/DTMasterCutlass$1": {
+    "name": "pegbeard/dungeontactics/items/master/DTMasterCutlass$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/master/DTMasterKnife": {
+    "name": "pegbeard/dungeontactics/items/master/DTMasterKnife",
+    "interfaces": [
+      "pegbeard/dungeontactics/handlers/IExtendedReach"
+    ]
+  },
+  "pegbeard/dungeontactics/items/unique/DTAlchemistsGlove$1": {
+    "name": "pegbeard/dungeontactics/items/unique/DTAlchemistsGlove$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/unique/DTAlchemistsGlove$2": {
+    "name": "pegbeard/dungeontactics/items/unique/DTAlchemistsGlove$2",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/unique/DTBackfireCannon$1": {
+    "name": "pegbeard/dungeontactics/items/unique/DTBackfireCannon$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/unique/DTBackfireCannon$2": {
+    "name": "pegbeard/dungeontactics/items/unique/DTBackfireCannon$2",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/unique/DTCoinCannon$1": {
+    "name": "pegbeard/dungeontactics/items/unique/DTCoinCannon$1",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/items/unique/DTCoinCannon$2": {
+    "name": "pegbeard/dungeontactics/items/unique/DTCoinCannon$2",
+    "interfaces": [
+      "net/minecraft/item/IItemPropertyGetter"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageExtendedAttack": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageExtendedAttack",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageExtendedAttack$DTExtendedAttackPacketHandler": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageExtendedAttack$DTExtendedAttackPacketHandler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageExtendedAttack$DTExtendedAttackPacketHandler$1": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageExtendedAttack$DTExtendedAttackPacketHandler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageRocketBoost": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageRocketBoost",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageRocketBoost$DTRocketBoostPacketHandler": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageRocketBoost$DTRocketBoostPacketHandler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageRocketJump": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageRocketJump",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageRocketJump$DTRocketJumpPacketHandler": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageRocketJump$DTRocketJumpPacketHandler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageShieldBash": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageShieldBash",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageShieldBash$DTShieldBashPacketHandler": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageShieldBash$DTShieldBashPacketHandler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageShieldBash$DTShieldBashPacketHandler$1": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageShieldBash$DTShieldBashPacketHandler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageTrinkets": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageTrinkets",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessage"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageTrinkets$DTMessageTrinketsPacketHandler": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageTrinkets$DTMessageTrinketsPacketHandler",
+    "interfaces": [
+      "net/minecraftforge/fml/common/network/simpleimpl/IMessageHandler"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTMessageTrinkets$DTMessageTrinketsPacketHandler$1": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTMessageTrinkets$DTMessageTrinketsPacketHandler$1",
+    "interfaces": [
+      "java/lang/Runnable"
+    ]
+  },
+  "pegbeard/dungeontactics/proxy/network/DTReachHandler": {
+    "name": "pegbeard/dungeontactics/proxy/network/DTReachHandler",
+    "annotations": [
+      {
+        "type": "METHOD",
+        "name": "Lnet/minecraftforge/fml/common/eventhandler/SubscribeEvent;",
+        "target": "customReach(Lnet/minecraftforge/client/event/MouseEvent;)V"
+      }
+    ]
+  }
+}

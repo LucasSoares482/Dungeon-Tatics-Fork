@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_battleaxe",
+    "textures": {
+        "layer0": "dungeontactics:items/bone_battleaxe"
+    }
+}

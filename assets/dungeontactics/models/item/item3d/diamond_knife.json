@@ -1,0 +1,8 @@
+{
+    "parent": "dungeontactics:item/item3d/wooden_knife",
+    "textures": {
+        "blade": "minecraft:blocks/diamond_block",
+        "handle": "minecraft:blocks/planks_oak",
+        "pommel": "minecraft:blocks/diamond_block"
+    }
+}

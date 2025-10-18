@@ -1,0 +1,106 @@
+{
+    "parent": "dungeontactics:item/item3d/3d_handheld",
+    "textures": {
+        "blade": "minecraft:blocks/planks_oak",
+        "handle": "minecraft:blocks/planks_oak",
+        "pommel": "minecraft:blocks/planks_oak"
+    },
+    "display": {
+        "thirdperson_righthand": {
+            "rotation": [ 0.0, -90.0, 0.0 ],
+            "translation": [ 0.0, 3.5, 0.5 ],
+            "scale": [ 0.85, 0.85, 0.85 ]
+        },
+        "thirdperson_lefthand": {
+            "rotation": [ 0.0, 90.0, 0.0 ],
+            "translation": [ 0.0, 3.5, 0.5 ],
+            "scale": [ 0.85, 0.85, 0.85 ]
+        }
+    },
+    "elements": [
+        {
+            "name": "Blade",
+            "from": [ 8, 10, 7.7 ], 
+            "to": [ 9, 11, 8.3 ], 
+            "faces": {
+                "north": { "texture": "#blade", "uv": [ 7, 5, 8, 6 ] },
+                "east": { "texture": "#blade", "uv": [ 7, 5, 7.6, 6 ] },
+                "south": { "texture": "#blade", "uv": [ 7, 5, 8, 6 ] },
+                "west": { "texture": "#blade", "uv": [ 7, 5, 7.6, 6 ] },
+                "up": { "texture": "#blade", "uv": [ 7, 7, 8, 7.6 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 8, 5, 7.6 ], 
+            "to": [ 9, 10, 8.4 ], 
+            "faces": {
+                "north": { "texture": "#blade", "uv": [ 7, 5, 8, 10 ] },
+                "east": { "texture": "#blade", "uv": [ 7, 5, 7.8, 10 ] },
+                "south": { "texture": "#blade", "uv": [ 7, 5, 8, 10 ] },
+                "west": { "texture": "#blade", "uv": [ 7, 5, 7.8, 10 ] },
+                "up": { "texture": "#blade", "uv": [ 7, 7, 8, 7.8 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 7, 5, 7.7 ], 
+            "to": [ 8, 10, 8.3 ], 
+            "faces": {
+                "north": { "texture": "#blade", "uv": [ 7, 5, 8, 10 ] },
+                "south": { "texture": "#blade", "uv": [ 7, 5, 8, 10 ] },
+                "west": { "texture": "#blade", "uv": [ 7, 5, 7.6, 10 ] },
+                "up": { "texture": "#blade", "uv": [ 7, 7, 8, 7.6 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 7, 4, 7.5 ], 
+            "to": [ 9, 5, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "south": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 5, 0.8 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 6.3, 4.6, 7.7 ], 
+            "to": [ 9.7, 5, 8.3 ], 
+            "faces": {
+                "north": { "texture": "#pommel", "uv": [ 0, 0, 3.4, 0.4 ] },
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "south": { "texture": "#pommel", "uv": [ 0, 0, 3.4, 0.4 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] }
+            }
+        },
+        {
+            "name": "Handle",
+            "from": [ 7, 2, 7.5 ], 
+            "to": [ 9, 4, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#handle", "uv": [ 7, 6, 9, 8 ] },
+                "east": { "texture": "#handle", "uv": [ 7, 6, 8, 8 ] },
+                "south": { "texture": "#handle", "uv": [ 7, 6, 9, 8 ] },
+                "west": { "texture": "#handle", "uv": [ 7, 6, 8, 8 ] },
+                "down": { "texture": "#handle", "uv": [ 7, 7, 9, 8 ] }
+            }
+        },
+        {
+            "name": "Pommel",
+            "from": [ 7.6, 1.4, 7.6 ], 
+            "to": [ 8.4, 2, 8.4 ], 
+            "faces": {
+                "north": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 0.6 ] },
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 0.6 ] },
+                "south": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 0.6 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 0.6 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 0.8 ] }
+            }
+        }
+    ]
+}

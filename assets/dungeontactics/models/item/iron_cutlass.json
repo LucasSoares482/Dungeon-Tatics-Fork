@@ -1,0 +1,14 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "dungeontactics:items/iron_cutlass"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "blocking": 1
+            },
+            "model": "dungeontactics:item/iron_cutlass_blocking"
+        }
+    ]
+}

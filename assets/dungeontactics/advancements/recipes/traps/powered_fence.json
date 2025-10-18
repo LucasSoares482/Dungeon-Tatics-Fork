@@ -1,0 +1,33 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:traps/powered_fence_single",
+            "dungeontactics:traps/powered_fence_multiple"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:traps/powered_fence_single"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:redstone_block"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/throwing_knife",
+    "textures": {
+        "layer0": "dungeontactics:items/throwing_knife_poison"
+    }
+}

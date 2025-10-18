@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "enginerrs_wrench_steel",
+    "pattern": [
+        " IN",
+        " II",
+        "I  "
+    ],
+    "key": {
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotSteel"
+        },
+        "N": {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:engineers_wrench_steel",
+        "count": 1
+    }
+}

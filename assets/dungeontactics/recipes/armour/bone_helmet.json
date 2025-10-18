@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "BBB",
+        "B B"
+    ],
+    "key": {
+        "B": {
+            "type": "forge:ore_dict",
+            "ore": "blockBone"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:bone_helmet"
+    }
+}

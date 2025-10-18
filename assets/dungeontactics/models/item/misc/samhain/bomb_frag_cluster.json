@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/bomb_frag_cluster",
+    "textures": {
+        "layer0": "dungeontactics:misc/samhain/pumpkin_frag"
+    }
+}

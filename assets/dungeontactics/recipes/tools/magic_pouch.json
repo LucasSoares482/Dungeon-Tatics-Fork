@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SLS",
+        "LML",
+        "LLL"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:string"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        },
+        "M": {
+            "item": "dungeontactics:magic_powder"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:magic_pouch",
+        "data": 639,
+        "count": 1
+    }
+}

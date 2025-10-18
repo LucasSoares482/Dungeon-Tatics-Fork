@@ -1,0 +1,36 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:tools/boomglove_left"
+        ]
+    },
+    "criteria": {
+        "has_flint_and_steel": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:flint_and_steel"
+                    }
+                ]
+            }
+        },
+        "has_gunpowder": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:gunpowder"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_flint_and_steel",
+            "has_gunpowder"
+        ]
+    ]
+}

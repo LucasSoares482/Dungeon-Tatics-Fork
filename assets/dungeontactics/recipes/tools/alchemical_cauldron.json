@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "NNN",
+        "NCN",
+        "NNN"
+    ],
+    "key": {
+        "C": {
+            "item": "minecraft:cauldron"
+        },
+        "N": {
+            "type": "forge:ore_dict",
+            "ore": "nuggetGold"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:alchemical_cauldron",
+        "count": 1
+    }
+}

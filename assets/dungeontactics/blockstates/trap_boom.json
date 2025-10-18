@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "hidden=false,triggered=false": { "model": "dungeontactics:trap_boom_set" },
+        "hidden=false,triggered=true": { "model": "dungeontactics:trap_boom_triggered" },
+        "hidden=true,triggered=false": { "model": "dungeontactics:trap_hidden" },
+        "hidden=true,triggered=true": { "model": "dungeontactics:trap_hidden" }
+    }
+}

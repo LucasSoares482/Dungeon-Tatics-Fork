@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "dungeonpedia",
+    "ingredients": [
+        {
+            "item": "minecraft:book"
+        },
+        {
+            "item": "minecraft:stonebrick",
+            "data": 0
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:dungeonpedia_volume_8",
+        "count": 1
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/item3d/potshot_firing",
+    "textures": {
+        "texture": "dungeontactics:items/items3d/unique_items/backfire_cannon"
+    }
+}

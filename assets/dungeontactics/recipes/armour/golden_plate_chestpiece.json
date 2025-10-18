@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "L L",
+        "LIL",
+        "III"
+    ],
+    "key": {
+        "L": {
+            "type": "forge:ore_dict",
+            "ore": "leather"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotGold"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:golden_plate_chestpiece"
+    }
+}

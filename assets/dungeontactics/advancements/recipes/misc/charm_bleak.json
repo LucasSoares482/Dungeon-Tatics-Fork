@@ -1,0 +1,120 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:misc/charm_bleak"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:misc/charm_bleak"
+            }
+        },
+        "has_charm_toxic": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_toxic"
+                    }
+                ]
+            }
+        },
+        "has_charm_sapping": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_sapping"
+                    }
+                ]
+            }
+        },
+        "has_charm_heavy": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_heavy"
+                    }
+                ]
+            }
+        },
+        "has_charm_emaciated": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_emaciated"
+                    }
+                ]
+            }
+        },
+        "has_charm_unintelligible": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_unintelligible"
+                    }
+                ]
+            }
+        },
+        "has_charm_darkened": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_darkened"
+                    }
+                ]
+            }
+        },
+        "has_charm_famine": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_famine"
+                    }
+                ]
+            }
+        },
+        "has_charm_barren": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_barren"
+                    }
+                ]
+            }
+        },
+        "has_charm_searing": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:charm_searing"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_charm_toxic",
+            "has_charm_sapping",
+            "has_charm_heavy",
+            "has_charm_emaciated",
+            "has_charm_unintelligible",
+            "has_charm_darkened",
+            "has_charm_famine",
+            "has_charm_barren",
+            "has_charm_searing",
+            "has_recipe"
+        ]
+    ]
+}

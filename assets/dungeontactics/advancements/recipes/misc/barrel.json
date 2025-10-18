@@ -1,0 +1,93 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:misc/barrel"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:misc/barrel"
+            }
+        },
+        "has_oak": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 0
+                    }
+                ]
+            }
+        },
+        "has_spruce": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 1
+                    }
+                ]
+            }
+        },
+        "has_birch": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 2
+                    }
+                ]
+            }
+        },
+        "has_jungle": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 3
+                    }
+                ]
+            }
+        },
+        "has_acacia": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 4
+                    }
+                ]
+            }
+        },
+        "has_darkoak": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 5
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_oak",
+            "has_spruce",
+            "has_birch",
+            "has_jungle",
+            "has_acacia",
+            "has_darkoak",
+            "has_recipe"
+        ]
+    ]
+}

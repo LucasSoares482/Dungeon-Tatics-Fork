@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "CIC",
+        "IRI",
+        "CIC"
+    ],
+    "key": {
+        "C": {
+            "type": "forge:ore_dict",
+            "ore": "cobblestone"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotIron"
+        },
+        "R": {
+            "type": "forge:ore_dict",
+            "ore": "blockRedstone"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:fan_block",
+        "count": 1
+    }
+}

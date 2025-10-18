@@ -1,0 +1,50 @@
+{
+    "pools": [
+        {
+            "name": "main",
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_1",
+                    "weight": 5
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_2",
+                    "weight": 5
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_3",
+                    "weight": 5
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_4",
+                    "weight": 5
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_5",
+                    "weight": 5
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_6",
+                    "weight": 5
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_7",
+                    "weight": 5
+                },
+                {
+                    "type": "item",
+                    "name": "dungeontactics:dungeonpedia_volume_8",
+                    "weight": 5
+                }
+            ]
+        }
+    ]
+}

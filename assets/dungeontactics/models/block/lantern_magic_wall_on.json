@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:block/lantern_magic_wall_off",
+    "textures": {
+        "Face": "minecraft:blocks/pumpkin_face_on"
+    }
+}

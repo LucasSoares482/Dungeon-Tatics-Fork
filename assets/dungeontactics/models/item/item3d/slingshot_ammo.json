@@ -1,0 +1,47 @@
+{
+    "parent": "dungeontactics:item/item3d/3d_handheld",
+    "textures": {
+        "texture": "dungeontactics:items/slingshot_ammo"
+    },
+    "display": {
+        "gui": {
+            "rotation": [ 0.0, 0.0, 0.0 ],
+            "translation": [ 0.0, 0.0, 0.0 ],
+            "scale": [ 2.0, 2.0, 2.0 ]
+        },
+        "firstperson_righthand": {
+            "rotation": [ 0.0, 0.0, 0.0 ],
+            "translation": [ 0.0, 1.0, 0.0 ],
+            "scale": [ 0.5, 0.5, 0.5 ]
+        },
+        "firstperson_lefthand": {
+            "rotation": [ 0.0, 0.0, 0.0 ],
+            "translation": [ 0.0, 1.0, 0.0 ],
+            "scale": [ 0.5, 0.5, 0.5 ]
+        },
+        "thirdperson_righthand": {
+            "rotation": [ 0.0, 0.0, 0.0 ],
+            "translation": [ 0.0, 0.0, 0.0 ],
+            "scale": [ 0.5, 0.5, 0.5 ]
+        },
+        "thirdperson_lefthand": {
+            "rotation": [ 0.0, 0.0, 0.0 ],
+            "translation": [ 0.0, 0.0, 0.0 ],
+            "scale": [ 0.5, 0.5, 0.5 ]
+        }
+    },
+    "elements": [
+        {
+            "from": [ 7, 7, 7 ], 
+            "to": [ 9, 9, 9 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 7, 7, 9, 9 ] },
+                "east": { "texture": "#texture", "uv": [ 7, 7, 9, 9 ] },
+                "south": { "texture": "#texture", "uv": [ 7, 7, 9, 9 ] },
+                "west": { "texture": "#texture", "uv": [ 7, 7, 9, 9 ] },
+                "up": { "texture": "#texture", "uv": [ 7, 7, 9, 9 ] },
+                "down": { "texture": "#texture", "uv": [ 7, 7, 9, 9 ] }
+            }
+        }
+    ]
+}

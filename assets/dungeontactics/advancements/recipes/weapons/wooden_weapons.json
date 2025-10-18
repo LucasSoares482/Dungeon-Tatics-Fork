@@ -1,0 +1,40 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/wooden_hammer_right",
+            "dungeontactics:weapons/wooden_club_right",
+            "dungeontactics:weapons/wooden_battleaxe_right",
+            "dungeontactics:weapons/wooden_glaive",
+            "dungeontactics:weapons/wooden_cutlass_right",
+            "dungeontactics:weapons/sharp_stick",
+            "dungeontactics:weapons/wooden_knife",
+            "dungeontactics:weapons/wooden_cestus",
+            "dungeontactics:weapons/wooden_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/wooden_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:stick"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

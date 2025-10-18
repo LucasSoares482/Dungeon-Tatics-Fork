@@ -1,0 +1,15 @@
+{
+    "parent": "dungeontactics:item/item3d/potshot",
+    "textures": {
+        "texture": "dungeontactics:items/items3d/unique_items/coin_cannon"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "pulling": 1,
+                "pull": 0.15
+            },
+            "model": "dungeontactics:item/item3d/unique_item/coin_cannon_firing"
+        }
+    ]
+}

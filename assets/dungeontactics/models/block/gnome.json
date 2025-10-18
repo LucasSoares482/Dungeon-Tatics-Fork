@@ -1,0 +1,172 @@
+{
+    "textures": {
+        "gnome": "dungeontactics:blocks/gnome"
+    },
+    "display": {
+        "gui": {
+            "rotation": [ 30, 45, 0 ],
+            "translation": [ 0, 0, 0 ],
+            "scale": [ 0.625, 0.625, 0.625 ]
+        },
+        "ground": {
+            "rotation": [ 0, 0, 0 ],
+            "translation": [ 0, 3, 0 ],
+            "scale": [ 0.25, 0.25, 0.25 ]
+        },
+        "fixed": {
+            "rotation": [ 0, 180, 0 ],
+            "translation": [ 0, 0, 0 ],
+            "scale": [ 1, 1, 1 ]
+        },
+        "head": {
+            "rotation": [ 0, 180, 0 ],
+            "translation": [ 0, 0, 0 ],
+            "scale": [ 1, 1, 1 ]
+        },
+        "firstperson_righthand": {
+            "rotation": [ 0, 315, 0 ],
+            "translation": [ 0, 2.5, 0 ],
+            "scale": [ 0.4, 0.4, 0.4 ]
+        },
+        "thirdperson_righthand": {
+            "rotation": [ 75, 315, 0 ],
+            "translation": [ 0, 2.5, 0 ],
+            "scale": [ 0.375, 0.375, 0.375 ]
+        }
+    },
+    "elements": [
+        {
+            "name": "Hat",
+            "from": [ 6.9, 6.1, 7.1 ], 
+            "to": [ 9.1, 7.6, 9.1 ], 
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 10, 2, 12, 3.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 8, 2, 10, 3.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 14, 2, 16, 3.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 12, 2, 14, 3.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 10, 0, 12, 2 ] },
+                "down": { "texture": "#gnome", "uv": [ 12, 0, 14, 2 ] }
+            }
+        },
+        {
+            "name": "Head",
+            "from": [ 7, 5, 7 ], 
+            "to": [ 9, 7.5, 9 ], 
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 2, 2, 4, 4.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 0, 2, 2, 4.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 6, 2, 8, 4.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 4, 2, 6, 4.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 2, 0, 4, 2 ] },
+                "down": { "texture": "#gnome", "uv": [ 4, 0, 6, 2 ] }
+            }
+        },
+        {
+            "name": "Nose",
+            "from": [ 7.75, 4.75, 6.5 ], 
+            "to": [ 8.25, 5.75, 7 ], 
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 6.5, 0.5, 7, 1.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 6, 0.5, 6.5, 1.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 7.5, 0.5, 8, 1.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 7, 0.5, 7.5, 1.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 6.5, 0, 7, 0.5 ] },
+                "down": { "texture": "#gnome", "uv": [ 7, 0, 7.5, 0.5 ] }
+            }
+        },
+        {
+            "name": "Beard",
+            "from": [ 6.9, 4, 6.9 ], 
+            "to": [ 9.1, 5.5, 7.4 ], 
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 0.5, 10, 4.5, 14 ] },
+                "east": { "texture": "#gnome", "uv": [ 0.5, 10, 4.5, 14 ] },
+                "south": { "texture": "#gnome", "uv": [ 0.5, 10, 4.5, 14 ] },
+                "west": { "texture": "#gnome", "uv": [ 0.5, 10, 4.5, 14 ] },
+                "up": { "texture": "#gnome", "uv": [ 0.5, 10, 4.5, 14 ] },
+                "down": { "texture": "#gnome", "uv": [ 0.5, 10, 4.5, 14 ] }
+            }
+        },
+        {
+            "name": "Body",
+            "from": [ 7, 2, 7.25 ], 
+            "to": [ 9, 5, 8.75 ], 
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 5.5, 6.5, 7.5, 9.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 4, 6.5, 5.5, 9.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 9, 6.5, 11, 9.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 7.5, 6.5, 9, 9.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 5.5, 5, 7.5, 6.5 ] },
+                "down": { "texture": "#gnome", "uv": [ 7.5, 5, 9.5, 6.5 ] }
+            }
+        },
+        {
+            "name": "LArm",
+            "from": [ 6, 3, 8.5 ], 
+            "to": [ 7, 5, 9.5 ], 
+            "rotation": { "origin": [ 8, 5.5, 8 ], "axis": "x", "angle": 45.0 },
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 12, 6.5, 13, 8.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 13, 6.5, 14, 8.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 14, 6.5, 15, 8.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 11, 6.5, 12, 8.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 12, 5.5, 13, 6.5 ] },
+                "down": { "texture": "#gnome", "uv": [ 13, 5.5, 14, 6.5 ] }
+            }
+        },
+        {
+            "name": "RArm",
+            "from": [ 9, 3, 8.5 ], 
+            "to": [ 10, 5, 9.5 ], 
+            "rotation": { "origin": [ 8, 5.5, 8 ], "axis": "x", "angle": 45.0 },
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 12, 6.5, 13, 8.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 11, 6.5, 12, 8.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 14, 6.5, 15, 8.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 13, 6.5, 14, 8.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 12, 5.5, 13, 6.5 ] },
+                "down": { "texture": "#gnome", "uv": [ 13, 5.5, 14, 6.5 ] }
+            }
+        },
+        {
+            "name": "MArm",
+            "from": [ 7, 3, 8.5 ], 
+            "to": [ 9, 4, 9.5 ], 
+            "rotation": { "origin": [ 8, 5.5, 8 ], "axis": "x", "angle": 45.0 },
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 11, 10.5, 13, 11.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 10, 10.5, 11, 11.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 14, 10.5, 16, 11.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 13, 10.5, 14, 11.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 13, 9.5, 15, 10.5 ] },
+                "down": { "texture": "#gnome", "uv": [ 11, 9.5, 13, 10.5 ] }
+            }
+        },
+        {
+            "name": "LLeg",
+            "from": [ 7, 0, 7.5 ], 
+            "to": [ 8, 2, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 1, 7.5, 2, 9.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 0, 7.5, 1, 9.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 3, 7.5, 4, 9.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 2, 7.5, 3, 9.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 2, 5.5, 3, 6.5 ] },
+                "down": { "texture": "#gnome", "uv": [ 1, 5.5, 2, 6.5 ] }
+            }
+        },
+        {
+            "name": "RLeg",
+            "from": [ 8, 0, 7.5 ], 
+            "to": [ 9, 2, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#gnome", "uv": [ 1, 7.5, 2, 9.5 ] },
+                "east": { "texture": "#gnome", "uv": [ 0, 7.5, 1, 9.5 ] },
+                "south": { "texture": "#gnome", "uv": [ 3, 7.5, 4, 9.5 ] },
+                "west": { "texture": "#gnome", "uv": [ 2, 7.5, 3, 9.5 ] },
+                "up": { "texture": "#gnome", "uv": [ 2, 5.5, 3, 6.5 ] },
+                "down": { "texture": "#gnome", "uv": [ 1, 5.5, 2, 6.5 ] }
+            }
+        }
+    ]
+}

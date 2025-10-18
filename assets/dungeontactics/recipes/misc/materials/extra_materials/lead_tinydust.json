@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustLead"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:lead_tinydust",
+        "count": 9
+    }
+}

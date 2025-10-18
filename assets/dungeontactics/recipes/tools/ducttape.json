@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SSS",
+        "BBB",
+        "PPP"
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "slimeball"
+        },
+        "P": {
+            "item": "minecraft:paper"
+        },
+        "B": {
+            "item": "minecraft:dye",
+            "data": 15
+        }
+    },
+    "result": {
+        "item": "dungeontactics:ducttape",
+        "count": 1
+    }
+}

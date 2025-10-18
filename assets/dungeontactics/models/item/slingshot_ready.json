@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/slingshot",
+    "textures": {
+        "layer0": "dungeontactics:items/slingshot_ready"
+    }
+}

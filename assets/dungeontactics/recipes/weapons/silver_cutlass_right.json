@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "silver_cutlass",
+    "pattern": [
+        "  I",
+        " I ",
+        "S  "
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotSilver"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:silver_cutlass",
+        "count": 1
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_cestus",
+    "textures": {
+        "layer0": "dungeontactics:items/silver_cestus"
+    }
+}

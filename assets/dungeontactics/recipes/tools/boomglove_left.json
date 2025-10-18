@@ -1,0 +1,28 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "ptd",
+    "pattern": [
+        " I ",
+        "IFL",
+        " LP"
+    ],
+    "key": {
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotIron"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        },
+        "F": {
+            "item": "minecraft:flint_and_steel"
+        },
+        "P": {
+            "item": "minecraft:heavy_weighted_pressure_plate"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:tunnelling_device",
+        "count": 1
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_hammer",
+    "textures": {
+        "layer0": "dungeontactics:items/silver_hammer"
+    }
+}

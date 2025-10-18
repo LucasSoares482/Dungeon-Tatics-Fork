@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCopper"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:copper_dust",
+        "count": 1
+    }
+}

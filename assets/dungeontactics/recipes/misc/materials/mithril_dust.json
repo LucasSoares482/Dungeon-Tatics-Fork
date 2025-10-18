@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyMithril"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:mithril_dust",
+        "count": 1
+    }
+}

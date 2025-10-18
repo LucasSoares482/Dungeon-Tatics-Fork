@@ -1,0 +1,76 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:fish_muscle"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.eatallpotionfish.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.eatallpotionfish.description"
+        },
+        "frame": "challenge"
+    },
+    "parent": "dungeontactics:dungeoneering/eat_potionfish",
+    "rewards": {
+        "experience": 100
+    },
+    "criteria": {
+        "swift": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_swift"
+                }
+            }
+        },
+        "flying": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_flying"
+                }
+            }
+        },
+        "lava": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_lava"
+                }
+            }
+        },
+        "muscle": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_muscle"
+                }
+            }
+        },
+        "lung": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_lung"
+                }
+            }
+        },
+        "obsidian": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_obsidian"
+                }
+            }
+        },
+        "tunnel": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_tunnel"
+                }
+            }
+        }
+    }
+}

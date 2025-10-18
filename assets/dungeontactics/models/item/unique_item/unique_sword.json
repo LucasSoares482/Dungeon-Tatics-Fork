@@ -1,0 +1,6 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "dungeontactics:items/unique_items/unique_sword"
+    }
+}

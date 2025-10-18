@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/steel_hammer_right",
+            "dungeontactics:weapons/steel_club_right",
+            "dungeontactics:weapons/steel_battleaxe_right",
+            "dungeontactics:weapons/steel_glaive",
+            "dungeontactics:weapons/steel_cutlass_right",
+            "dungeontactics:weapons/steel_knife",
+            "dungeontactics:weapons/steel_cestus",
+            "dungeontactics:weapons/steel_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/steel_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:steel_ingot"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

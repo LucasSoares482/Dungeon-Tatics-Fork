@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "age=0": { "model": "dungeontactics:bush_cherrybomb_small" },
+        "age=1": { "model": "dungeontactics:bush_cherrybomb_medium" },
+        "age=2": { "model": "dungeontactics:bush_cherrybomb_large" },
+        "age=3": { "model": "dungeontactics:bush_cherrybomb_baring" }
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "C",
+        "C"
+    ],
+    "key": {
+        "C": {
+	        "item": "minecraft:carpet",
+				"data" : 2
+        }
+    },
+    "result": {
+        "item": "dungeontactics:cushion_magenta",
+        "count": 1
+    }
+}

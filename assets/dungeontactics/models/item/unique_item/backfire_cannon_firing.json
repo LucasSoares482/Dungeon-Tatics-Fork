@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/unique_item/backfire_cannon",
+    "textures": {
+        "layer0": "dungeontactics:items/unique_items/backfire_cannon_firing"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "age=0": { "model": "dungeontactics:bush_glowcurrent_small" },
+        "age=1": { "model": "dungeontactics:bush_glowcurrent_medium" },
+        "age=2": { "model": "dungeontactics:bush_glowcurrent_large" },
+        "age=3": { "model": "dungeontactics:bush_glowcurrent_baring" }
+    }
+}

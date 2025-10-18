@@ -1,0 +1,37 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:misc/books/dungeonpedia_volume_1",
+            "dungeontactics:misc/books/dungeonpedia_volume_2",
+            "dungeontactics:misc/books/dungeonpedia_volume_3",
+            "dungeontactics:misc/books/dungeonpedia_volume_4",
+            "dungeontactics:misc/books/dungeonpedia_volume_5",
+            "dungeontactics:misc/books/dungeonpedia_volume_6"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:misc/books/dungeonpedia_volume_1"
+            }
+        },
+        "has_book": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:book"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_book",
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "throwing_knife",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotIron"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetIron"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:throwing_knife",
+        "count": 5
+    }
+}

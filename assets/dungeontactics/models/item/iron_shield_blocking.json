@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/stone_shield_blocking",
+    "textures": {
+        "layer0": "dungeontactics:items/iron_shield"
+    }
+}

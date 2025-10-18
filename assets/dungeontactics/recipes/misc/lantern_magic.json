@@ -1,0 +1,27 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "NMN",
+        "MLM",
+        "NPN"
+    ],
+    "key": {
+        "N": {
+            "type": "forge:ore_dict",
+            "ore": "nuggetGold"
+        },
+        "M": {
+            "item": "dungeontactics:magic_powder"
+        },
+        "L": {
+            "item": "dungeontactics:lantern_iron"
+        },
+        "P": {
+            "item": "minecraft:pumpkin"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:lantern_magic",
+        "count": 1
+    }
+}

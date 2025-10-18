@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_club",
+    "textures": {
+        "layer0": "dungeontactics:items/diamond_club"
+    }
+}

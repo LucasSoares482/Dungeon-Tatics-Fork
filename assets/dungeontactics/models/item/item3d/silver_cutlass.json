@@ -1,0 +1,8 @@
+{
+    "parent": "dungeontactics:item/item3d/wooden_cutlass",
+    "textures": {
+        "blade": "dungeontactics:blocks/silver_block",
+        "handle": "minecraft:blocks/planks_oak",
+        "guard": "dungeontactics:blocks/silver_block"
+    }
+}

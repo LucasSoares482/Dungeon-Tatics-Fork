@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustOsmium"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:osmium_tinydust",
+        "count": 9
+    }
+}

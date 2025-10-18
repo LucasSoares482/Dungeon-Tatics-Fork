@@ -1,0 +1,14 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "dungeontactics:items/wooden_cutlass"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "blocking": 1
+            },
+            "model": "dungeontactics:item/wooden_cutlass_blocking"
+        }
+    ]
+}

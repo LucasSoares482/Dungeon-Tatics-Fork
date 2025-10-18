@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSilver"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:silver_ingot",
+        "count": 1
+    }
+}

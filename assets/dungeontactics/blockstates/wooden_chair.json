@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=north":	{ "model": "dungeontactics:wooden_chair" },
+        "facing=south":	{ "model": "dungeontactics:wooden_chair", "y": 180 },
+        "facing=east":	{ "model": "dungeontactics:wooden_chair", "y": 90 },
+        "facing=west":	{ "model": "dungeontactics:wooden_chair", "y": 270 }
+    }
+}

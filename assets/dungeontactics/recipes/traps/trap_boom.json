@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "IPI",
+        "DRD"
+    ],
+    "key": {
+        "I": {
+            "item": "minecraft:tnt"
+        },
+        "R": {
+            "type": "forge:ore_dict",
+            "ore": "dustRedstone"
+        },
+        "P": {
+            "item": "minecraft:stone_pressure_plate"
+        },
+        "D": {
+            "item": "minecraft:dispenser"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:trap_boom"
+    }
+}

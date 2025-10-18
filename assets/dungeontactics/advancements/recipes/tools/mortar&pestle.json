@@ -1,0 +1,62 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:tools/mortar&pestle",
+            "dungeontactics:tools/grinder_block",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_blastshroom",
+            "dungeontactics:misc/materials/coal_dust",
+            "dungeontactics:misc/materials/coal_tinydust",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_coal",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_coalshroom",
+            "dungeontactics:misc/materials/iron_dust",
+            "dungeontactics:misc/materials/iron_tinydust",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_ironshroom",
+            "dungeontactics:misc/materials/silver_dust",
+            "dungeontactics:misc/materials/silver_tinydust",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_silvershroom",
+            "dungeontactics:misc/materials/gold_dust",
+            "dungeontactics:misc/materials/gold_tinydust",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_goldshroom",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_steelshroom",
+            "dungeontactics:misc/materials/mithril_dust",
+            "dungeontactics:misc/materials/mithril_tinydust",
+            "dungeontactics:misc/materials/mortar_pestle/dust_from_mithrilshroom"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:tools/mortar&pestle"
+            }
+        },
+        "has_grinder": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:mortar&pestle"
+                    }
+                ]
+            }
+        },
+        "has_flint": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:flint"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_recipe",
+			"has_grinder",
+            "has_flint"
+        ]
+    ]
+}

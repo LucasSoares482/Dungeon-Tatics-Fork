@@ -1,0 +1,152 @@
+{
+    "parent": "dungeontactics:item/item3d/3d_handheld",
+    "textures": {
+        "fuse": "minecraft:blocks/wool_colored_silver",
+        "body": "minecraft:blocks/concrete_black",
+        "band": "minecraft:blocks/wool_colored_green"
+    },
+    "display": {
+        "gui": {
+            "rotation": [ 30.0, 45.0, 0.0 ],
+            "translation": [ 0.0, 0.0, 0.0 ],
+            "scale": [ 1.0, 1.0, 1.0 ]
+        },
+        "firstperson_righthand": {
+            "rotation": [ -20.0, -135.0, -25.0 ],
+            "translation": [ 0.0, 2.0, 0.0 ],
+            "scale": [ 0.4, 0.4, 0.4 ]
+        },
+        "firstperson_lefthand": {
+            "rotation": [ -20.0, -135.0, -25.0 ],
+            "translation": [ 0.0, 2.0, 0.0 ],
+            "scale": [ 0.4, 0.4, 0.4 ]
+        },
+        "thirdperson_righthand": {
+            "rotation": [ -20.0, -135.0, -35.0 ],
+            "translation": [ 0.0, 0.0, 0.0 ],
+            "scale": [ 0.375, 0.375, 0.375 ]
+        },
+        "thirdperson_lefthand": {
+            "rotation": [ 20.0, -35.0, 35.0 ],
+            "translation": [ 0.0, 0.0, 0.0 ],
+            "scale": [ 0.375, 0.375, 0.375 ]
+        }
+    },
+    "elements": [
+        {
+            "name": "Fuse",
+            "from": [ 8.5, 13.5, 8.5 ], 
+            "to": [ 9.5, 14.5, 9.5 ], 
+            "faces": {
+                "north": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "east": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "south": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "west": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "up": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "down": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] }
+            }
+        },
+        {
+            "name": "Fuse",
+            "from": [ 8, 13, 8 ], 
+            "to": [ 9, 14, 9 ], 
+            "faces": {
+                "north": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "east": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "south": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "west": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "up": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] },
+                "down": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] }
+            }
+        },
+        {
+            "name": "Fuse",
+            "from": [ 7.5, 11.5, 7.5 ], 
+            "to": [ 8.5, 13.5, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#fuse", "uv": [ 7, 7, 8, 9 ] },
+                "east": { "texture": "#fuse", "uv": [ 7, 7, 8, 9 ] },
+                "south": { "texture": "#fuse", "uv": [ 7, 7, 8, 9 ] },
+                "west": { "texture": "#fuse", "uv": [ 7, 7, 8, 9 ] },
+                "up": { "texture": "#fuse", "uv": [ 7, 7, 8, 8 ] }
+            }
+        },
+        {
+            "name": "Nubbin",
+            "from": [ 7, 10.5, 7 ], 
+            "to": [ 9, 11.5, 9 ], 
+            "faces": {
+                "north": { "texture": "#body", "uv": [ 7, 7, 9, 8 ] },
+                "east": { "texture": "#body", "uv": [ 7, 7, 9, 8 ] },
+                "south": { "texture": "#body", "uv": [ 7, 7, 9, 8 ] },
+                "west": { "texture": "#body", "uv": [ 7, 7, 9, 8 ] },
+                "up": { "texture": "#body", "uv": [ 7, 7, 9, 9 ] }
+            }
+        },
+        {
+            "name": "Band",
+            "from": [ 5.9, 7.5, 4.9 ], 
+            "to": [ 10.1, 8.5, 11.1 ], 
+            "faces": {
+                "north": { "texture": "#band", "uv": [ 6, 6, 10.2, 7 ] },
+                "east": { "texture": "#band", "uv": [ 5, 6, 11.2, 7 ] },
+                "south": { "texture": "#band", "uv": [ 6, 6, 10.2, 7 ] },
+                "west": { "texture": "#band", "uv": [ 5, 6, 11.2, 7 ] },
+                "up": { "texture": "#band", "uv": [ 6, 5, 10.2, 11.2 ] },
+                "down": { "texture": "#band", "uv": [ 6, 5, 10.2, 11.2 ] }
+            }
+        },
+        {
+            "name": "Band",
+            "from": [ 4.9, 7.5, 5.9 ], 
+            "to": [ 11.1, 8.5, 10.1 ], 
+            "faces": {
+                "north": { "texture": "#band", "uv": [ 6, 6, 12.2, 7 ] },
+                "east": { "texture": "#band", "uv": [ 5, 6, 9.2, 7 ] },
+                "south": { "texture": "#band", "uv": [ 6, 6, 12.2, 7 ] },
+                "west": { "texture": "#band", "uv": [ 5, 6, 9.2, 7 ] },
+                "up": { "texture": "#band", "uv": [ 6, 5, 12.2, 9.2 ] },
+                "down": { "texture": "#band", "uv": [ 6, 5, 12.2, 9.2 ] }
+            }
+        },
+        {
+            "name": "Body",
+            "from": [ 6, 5, 6 ], 
+            "to": [ 10, 11, 10 ], 
+            "faces": {
+                "north": { "texture": "#body", "uv": [ 6, 5, 10, 11 ] },
+                "east": { "texture": "#body", "uv": [ 6, 5, 10, 11 ] },
+                "south": { "texture": "#body", "uv": [ 6, 5, 10, 11 ] },
+                "west": { "texture": "#body", "uv": [ 6, 5, 10, 11 ] },
+                "up": { "texture": "#body", "uv": [ 6, 6, 10, 10 ] },
+                "down": { "texture": "#body", "uv": [ 6, 6, 10, 10 ] }
+            }
+        },
+        {
+            "name": "Body",
+            "from": [ 5, 6, 6 ], 
+            "to": [ 11, 10, 10 ], 
+            "faces": {
+                "north": { "texture": "#body", "uv": [ 5, 6, 11, 10 ] },
+                "east": { "texture": "#body", "uv": [ 6, 6, 10, 10 ] },
+                "south": { "texture": "#body", "uv": [ 5, 6, 11, 10 ] },
+                "west": { "texture": "#body", "uv": [ 6, 6, 10, 10 ] },
+                "up": { "texture": "#body", "uv": [ 5, 6, 11, 10 ] },
+                "down": { "texture": "#body", "uv": [ 5, 6, 11, 10 ] }
+            }
+        },
+        {
+            "name": "Body",
+            "from": [ 6, 6, 5 ], 
+            "to": [ 10, 10, 11 ], 
+            "faces": {
+                "north": { "texture": "#body", "uv": [ 6, 6, 10, 10 ] },
+                "east": { "texture": "#body", "uv": [ 5, 6, 11, 10 ] },
+                "south": { "texture": "#body", "uv": [ 6, 6, 10, 10 ] },
+                "west": { "texture": "#body", "uv": [ 5, 6, 11, 10 ] },
+                "up": { "texture": "#body", "uv": [ 6, 5, 10, 11 ] },
+                "down": { "texture": "#body", "uv": [ 6, 5, 10, 11 ] }
+            }
+        }
+    ]
+}

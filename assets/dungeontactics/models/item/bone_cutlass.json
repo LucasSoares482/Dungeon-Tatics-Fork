@@ -1,0 +1,14 @@
+{
+    "parent": "dungeontactics:item/wooden_cutlass",
+    "textures": {
+        "layer0": "dungeontactics:items/bone_cutlass"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "blocking": 1
+            },
+            "model": "dungeontactics:item/bone_cutlass_blocking"
+        }
+    ]
+}

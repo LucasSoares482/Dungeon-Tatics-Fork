@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "STS",
+        " S ",
+        " S "
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "T": {
+            "item": "minecraft:string"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:slingshot",
+        "count": 1
+    }
+}

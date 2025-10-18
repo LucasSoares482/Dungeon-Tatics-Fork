@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "minecraft:string"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "gunpowder"
+        },
+        {
+            "item": "minecraft:flower_pot"
+        },
+        {
+            "item": "minecraft:blaze_powder"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:bomb_pyro",
+        "count": 1
+    }
+}

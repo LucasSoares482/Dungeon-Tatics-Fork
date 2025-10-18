@@ -1,0 +1,6 @@
+{
+    "parent": "block/cross",
+    "textures": {
+        "cross": "dungeontactics:blocks/mushroom_mithril"
+    }
+}

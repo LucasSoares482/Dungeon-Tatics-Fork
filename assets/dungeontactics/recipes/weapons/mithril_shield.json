@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "IRI",
+        " I "
+    ],
+    "key": {
+        "R": {
+            "type": "forge:ore_dict",
+            "ore": "cobblestone"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:mithril_shield",
+        "count": 1
+    }
+}

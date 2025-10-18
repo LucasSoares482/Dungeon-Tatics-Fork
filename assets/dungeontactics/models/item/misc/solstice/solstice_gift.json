@@ -1,0 +1,6 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "dungeontactics:misc/solstice/solstice_gift"
+    }
+}

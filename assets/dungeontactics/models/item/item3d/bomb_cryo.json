@@ -1,0 +1,8 @@
+{
+    "parent": "dungeontactics:item/item3d/bomb_frag",
+    "textures": {
+        "fuse": "minecraft:blocks/wool_colored_silver",
+        "body": "minecraft:blocks/concrete_black",
+        "band": "minecraft:blocks/wool_colored_cyan"
+    }
+}

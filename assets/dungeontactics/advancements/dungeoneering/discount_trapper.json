@@ -1,0 +1,42 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:caltrops"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.discount_trapper.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.discount_trapper.description"
+        }
+    },
+    "parent": "dungeontactics:dungeoneering/root",
+    "criteria": {
+        "caltrops": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:caltrops"
+                    }
+                ]
+            }
+        },
+        "poison_caltrops": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:caltrops_poison"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "caltrops",
+            "poison_caltrops"
+        ]
+    ]
+}

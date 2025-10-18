@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "caustic_knife",
+    "ingredients": [
+        {
+            "item": "dungeontactics:throwing_knife"
+        },
+        {
+            "item": "dungeontactics:throwing_knife"
+        },
+        {
+            "item": "dungeontactics:throwing_knife"
+        },
+        {
+            "item": "dungeontactics:flower_ailment"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:throwing_knife_caustic",
+        "count": 3
+    }
+}

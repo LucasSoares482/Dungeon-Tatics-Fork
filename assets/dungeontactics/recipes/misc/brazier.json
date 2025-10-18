@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ICI",
+        " I "
+    ],
+    "key": {
+        "C": {
+            "type": "forge:ore_dict",
+            "ore": "blockCoal"
+        },
+        "I": {
+            "item": "minecraft:iron_bars"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:brazier",
+        "count": 1
+    }
+}

@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "NCN",
+        "CFC",
+        "NCN"
+    ],
+    "key": {
+        "C": {
+            "item": "minecraft:fire_charge"
+        },
+        "N": {
+            "type": "forge:ore_dict",
+            "ore": "netherrack"
+        },
+        "F": {
+            "item": "dungeontactics:fan_block"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:flamer_block",
+        "count": 1
+    }
+}

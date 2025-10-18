@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyOsmium"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:osmium_dust",
+        "count": 1
+    }
+}

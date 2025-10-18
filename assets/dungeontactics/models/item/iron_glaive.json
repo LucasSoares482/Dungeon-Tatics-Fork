@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_glaive",
+    "textures": {
+        "layer0": "dungeontactics:items/iron_glaive"
+    }
+}

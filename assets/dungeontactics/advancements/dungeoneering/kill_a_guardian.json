@@ -1,0 +1,28 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:charm_bleak"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.killtowerguardian.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.killtowerguardian.description"
+        },
+        "frame": "challenge"
+    },
+    "parent": "dungeontactics:dungeoneering/root",
+    "rewards": {
+        "experience": 100
+    },
+    "criteria": {
+        "guardian": {
+            "trigger": "minecraft:player_killed_entity",
+            "conditions": {
+                "entity": {
+                    "type": "dungeontactics:towerguardian"
+                }
+            }
+        }
+    }
+}

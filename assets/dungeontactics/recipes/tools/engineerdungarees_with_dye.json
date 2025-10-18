@@ -1,0 +1,27 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "dungarees",
+    "pattern": [
+        "CIC",
+        "IDI",
+        "C C"
+    ],
+    "key": {
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotIron"
+        },
+        "C": {
+            "item": "minecraft:wool",
+            "data": 0
+        },
+        "D": {
+            "item": "minecraft:dye",
+            "data": 12
+        }
+    },
+    "result": {
+        "item": "dungeontactics:engineer_dungarees",
+        "count": 1
+    }
+}

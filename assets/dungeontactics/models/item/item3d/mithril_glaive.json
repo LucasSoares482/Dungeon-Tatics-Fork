@@ -1,0 +1,8 @@
+{
+    "parent": "dungeontactics:item/item3d/wooden_glaive",
+    "textures": {
+        "blade": "dungeontactics:blocks/mithril_block",
+        "handle": "minecraft:blocks/planks_oak",
+        "pommel": "dungeontactics:blocks/mithril_block"
+    }
+}

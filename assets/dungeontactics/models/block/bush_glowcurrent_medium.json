@@ -1,0 +1,7 @@
+{
+    "parent": "dungeontactics:block/bush_medium_base",
+    "textures": {
+        "all": "dungeontactics:blocks/bush_glowcurrent_bare",
+        "particle": "dungeontactics:blocks/bush_glowcurrent_bare"
+    }
+}

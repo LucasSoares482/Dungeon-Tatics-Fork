@@ -1,0 +1,10 @@
+{
+    "parent": "dungeontactics:block/barrel_base",
+    "textures": {
+        "innerbottom": "dungeontactics:blocks/barrel_bottom",
+        "innertop": "dungeontactics:blocks/powderkeg_top",
+        "innerside": "minecraft:blocks/planks_spruce",
+        "outertop": "minecraft:blocks/planks_spruce",
+        "outerside": "dungeontactics:blocks/powderkeg_side"
+    }
+}

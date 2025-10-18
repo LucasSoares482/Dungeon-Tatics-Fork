@@ -1,0 +1,76 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:ration_standard"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.born_survivor.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.born_survivor.description"
+        },
+        "frame": "challenge"
+    },
+    "parent": "dungeontactics:dungeoneering/root",
+    "rewards": {
+        "experience": 100
+    },
+    "criteria": {
+        "ration": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:ration_standard"
+                }
+            }
+        },
+        "stab": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:sharp_stick"
+                }
+            }
+        },
+        "boom": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_frag"
+                    }
+                ]
+            }
+        },
+        "heart": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:heart_jar"
+                    }
+                ]
+            }
+        },
+        "cherrybomb": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:cherry_bomb"
+                    }
+                ]
+            }
+        },
+        "slingshot": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:slingshot"
+                    }
+                ]
+            }
+        }
+    }
+}

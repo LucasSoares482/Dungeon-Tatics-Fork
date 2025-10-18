@@ -1,0 +1,104 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:misc/convenience/planks_from_sticks"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:misc/convenience/planks_from_sticks"
+            }
+        },
+        "has_oak": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 0
+                    }
+                ]
+            }
+        },
+        "has_spruce": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 1
+                    }
+                ]
+            }
+        },
+        "has_birch": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 2
+                    }
+                ]
+            }
+        },
+        "has_jungle": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 3
+                    }
+                ]
+            }
+        },
+        "has_acacia": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 4
+                    }
+                ]
+            }
+        },
+        "has_darkoak": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:planks",
+                        "data": 5
+                    }
+                ]
+            }
+        },
+        "has_stick": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:stick"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_oak",
+            "has_spruce",
+            "has_birch",
+            "has_jungle",
+            "has_acacia",
+            "has_darkoak",
+            "has_stick",
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "ISB",
+        "SRS",
+        "WSW"
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "slabWood"
+        },
+        "W": {
+            "item": "minecraft:wool",
+			"data": 15
+        },
+        "R": {
+            "type": "forge:ore_dict",
+            "ore": "blockRedstone"
+        },
+        "B": {
+            "item": "minecraft:stone_button"
+        },
+        "I": {
+            "item": "minecraft:iron_bars"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:radio",
+        "count": 1
+    }
+}

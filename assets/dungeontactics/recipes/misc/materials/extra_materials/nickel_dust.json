@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyNickel"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:nickel_dust",
+        "count": 1
+    }
+}

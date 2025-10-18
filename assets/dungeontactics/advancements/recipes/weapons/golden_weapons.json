@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/golden_hammer_right",
+            "dungeontactics:weapons/golden_club_right",
+            "dungeontactics:weapons/golden_battleaxe_right",
+            "dungeontactics:weapons/golden_glaive",
+            "dungeontactics:weapons/golden_cutlass_right",
+            "dungeontactics:weapons/golden_knife",
+            "dungeontactics:weapons/golden_cestus",
+            "dungeontactics:weapons/golden_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/golden_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:gold_ingot"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

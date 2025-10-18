@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SAS"
+    ],
+    "key": {
+        "A": {
+            "item": "minecraft:leather_boots",
+            "data": 32767
+        },
+        "S": {
+            "item": "minecraft:slime"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:bounce_boots",
+        "count": 1
+    }
+}

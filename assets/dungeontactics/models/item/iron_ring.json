@@ -1,0 +1,14 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "dungeontactics:items/iron_ring"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "active": 1
+            },
+            "model": "dungeontactics:item/iron_ring_active"
+        }
+    ]
+}

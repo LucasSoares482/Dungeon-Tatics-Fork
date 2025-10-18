@@ -1,0 +1,54 @@
+[
+	{
+		"name": "BERRIES",
+		"ingredient": [
+			{
+				"item": "minecraft:apple"
+			},
+			{
+				"item": "minecraft:melon"
+			},
+			{
+				"item": "minecraft:pumpkin"
+			},
+			{
+				"item": "dungeontactics:cherry_bomb"
+			},
+			{
+				"item": "dungeontactics:incindiberry"
+			},
+			{
+				"item": "dungeontactics:glowcurrent"
+			}
+		]
+	},
+	{
+		"name": "SHROOMS",
+		"ingredient": [
+			{
+				"item": "minecraft:red_mushroom"
+			},
+			{
+				"item": "minecraft:brown_mushroom"
+			},
+			{
+				"item": "dungeontactics:mushroom_blast"
+			},
+			{
+				"item": "dungeontactics:mushroom_coal"
+			},
+			{
+				"item": "dungeontactics:mushroom_iron"
+			},
+			{
+				"item": "dungeontactics:mushroom_silver"
+			},
+			{
+				"item": "dungeontactics:mushroom_gold"
+			},
+			{
+				"item": "dungeontactics:mushroom_mithril"
+			}
+		]
+	}
+]

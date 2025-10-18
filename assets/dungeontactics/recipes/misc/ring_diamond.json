@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "D",
+        "R"
+    ],
+    "key": {
+        "R": {
+            "item": "dungeontactics:golden_ring"
+        },
+        "D": {
+            "type": "forge:ore_dict",
+            "ore": "nuggetDiamond"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:diamond_ring",
+        "count": 1
+    }
+}

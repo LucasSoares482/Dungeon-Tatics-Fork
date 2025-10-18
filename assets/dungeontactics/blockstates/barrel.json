@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "placer=world": { "model": "dungeontactics:barrel" },
+        "placer=player": { "model": "dungeontactics:barrel" }
+    }
+}

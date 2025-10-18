@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_cutlass_blocking",
+    "textures": {
+        "layer0": "dungeontactics:items/steel_cutlass"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/wooden_axe",
+    "textures": {
+        "layer0": "dungeontactics:items/steel_axe"
+    }
+}

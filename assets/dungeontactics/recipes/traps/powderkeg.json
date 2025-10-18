@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "GWG",
+        "WGW",
+        "GWG"
+    ],
+    "key": {
+        "W": {
+            "type": "forge:ore_dict",
+            "ore": "plankWood"
+        },
+        "G": {
+            "type": "forge:ore_dict",
+            "ore": "gunpowder"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:powderkeg",
+        "count": 1
+    }
+}

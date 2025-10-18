@@ -1,0 +1,31 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:alchemical_cauldron"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.getalchemicalcauldron.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.getalchemicalcauldron.description"
+        }
+    },
+    "parent": "dungeontactics:dungeoneering/root",
+    "criteria": {
+        "cauldron": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:alchemical_cauldron"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "cauldron"
+        ]
+    ]
+}

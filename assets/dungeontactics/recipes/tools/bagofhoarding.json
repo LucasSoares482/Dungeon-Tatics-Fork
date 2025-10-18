@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SLS",
+        "LCL",
+        "LLL"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:string"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        },
+        "C": {
+            "item": "minecraft:ender_chest"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:bagofhoarding",
+        "count": 1
+    }
+}

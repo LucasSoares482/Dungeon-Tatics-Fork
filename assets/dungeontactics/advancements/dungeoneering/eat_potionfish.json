@@ -1,0 +1,83 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:fish_swift"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.eatpotionfish.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.eatpotionfish.description"
+        }
+    },
+    "parent": "dungeontactics:dungeoneering/root",
+    "criteria": {
+        "swift": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_swift"
+                }
+            }
+        },
+        "flying": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_flying"
+                }
+            }
+        },
+        "lava": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_lava"
+                }
+            }
+        },
+        "muscle": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_muscle"
+                }
+            }
+        },
+        "lung": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_lung"
+                }
+            }
+        },
+        "obsidian": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_obsidian"
+                }
+            }
+        },
+        "tunnel": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "dungeontactics:fish_tunnel"
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "swift",
+            "flying",
+            "lava",
+            "muscle",
+            "lung",
+            "obsidian",
+            "tunnel"
+        ]
+    ]
+}

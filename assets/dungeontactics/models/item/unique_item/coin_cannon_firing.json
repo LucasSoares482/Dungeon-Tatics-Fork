@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/unique_item/coin_cannon",
+    "textures": {
+        "layer0": "dungeontactics:items/unique_items/coin_cannon_firing"
+    }
+}

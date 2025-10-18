@@ -1,0 +1,21 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:golden_plate_faceplate"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.root.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.root.description"
+        },
+        "background": "dungeontactics:textures/gui/advancements/dungeoneering.png",
+        "show_toast": false,
+        "announce_to_chat": false
+    },
+    "criteria": {
+        "kill": {
+            "trigger": "minecraft:player_killed_entity"
+        }
+    }
+}

@@ -1,0 +1,108 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:bomb_frag"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.getbomb.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.getbomb.description"
+        }
+    },
+    "parent": "dungeontactics:dungeoneering/root",
+    "criteria": {
+        "boom": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_frag"
+                    }
+                ]
+            }
+        },
+        "boom_cluster": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_frag_cluster"
+                    }
+                ]
+            }
+        },
+        "cryo": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_cryo"
+                    }
+                ]
+            }
+        },
+        "cryo_cluster": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_cryo_cluster"
+                    }
+                ]
+            }
+        },
+        "porting": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_porting"
+                    }
+                ]
+            }
+        },
+        "porting_cluster": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_porting_cluster"
+                    }
+                ]
+            }
+        },
+        "pyro": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_pyro"
+                    }
+                ]
+            }
+        },
+        "pyro_cluster": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bomb_pyro_cluster"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "boom",
+            "boom_cluster",
+            "cryo",
+            "cryo_cluster",
+            "porting",
+            "porting_cluster",
+            "pyro",
+            "pyro_cluster"
+        ]
+    ]
+}

@@ -1,0 +1,73 @@
+{
+    "pools": [
+        {
+            "name": "pools",
+            "rolls": {
+                "min": 1,
+                "max": 3
+            },
+            "entries": [
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/food_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/arbour_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/ore_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/tool_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/book_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/quiver_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/magic_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/potion_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/loot_bags/record_bag",
+                    "weight": 5
+                },
+                {
+                    "type": "loot_table",
+                    "name": "dungeontactics:/charms_list",
+                    "weight": 3
+                },
+                {
+                    "type": "loot_table",
+                    "name": "minecraft:gameplay/fishing/junk",
+                    "weight": 4
+                },
+                {
+                    "type": "loot_table",
+                    "name": "minecraft:gameplay/fishing/treasure",
+                    "weight": 4
+                }
+            ]
+        }
+    ]
+}

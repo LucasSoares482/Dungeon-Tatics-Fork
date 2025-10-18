@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "jam_slice",
+    "ingredients": [
+        {
+            "item": "dungeontactics:toast_slice"
+        },
+        {
+            "item": "dungeontactics:toast_slice"
+        },
+        {
+            "item": "dungeontactics:toast_slice"
+        },
+        {
+            "item": "dungeontactics:toast_slice"
+        },
+        {
+            "item": "dungeontactics:toast_slice"
+        },
+        {
+            "item": "dungeontactics:toast_slice"
+        },
+		{
+			"item": "dungeontactics:jam"
+		}
+    ],
+    "result": {
+        "item": "dungeontactics:jam_on_toast",
+        "count": 6
+    }
+}

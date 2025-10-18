@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+		{
+			"item": "#SHROOMS"
+		},
+		{
+			"item": "#SHROOMS"
+		},
+		{
+		  "item": "minecraft:bowl"
+		}
+    ],
+    "result": {
+        "item": "minecraft:mushroom_stew",
+        "count": 1
+    }
+}

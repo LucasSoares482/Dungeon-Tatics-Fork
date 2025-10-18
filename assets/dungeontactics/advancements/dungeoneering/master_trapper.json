@@ -1,0 +1,109 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:trap_fire"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.master_trapper.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.master_trapper.description"
+        }
+    },
+    "parent": "dungeontactics:dungeoneering/discount_trapper",
+    "rewards": {
+        "experience": 100
+    },
+    "criteria": {
+        "boom": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_boom"
+                    }
+                ]
+            }
+        },
+        "piston": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_piston"
+                    }
+                ]
+            }
+        },
+        "fire": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_fire"
+                    }
+                ]
+            }
+        },
+        "clamp": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_clamp"
+                    }
+                ]
+            }
+        },
+        "fume": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_foul"
+                    }
+                ]
+            }
+        },
+        "ailing": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_ailment"
+                    }
+                ]
+            }
+        },
+        "port": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_port"
+                    }
+                ]
+            }
+        },
+        "ambush": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_ambush"
+                    }
+                ]
+            }
+        },
+        "spectral": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:trap_spectral"
+                    }
+                ]
+            }
+        }
+    }
+}

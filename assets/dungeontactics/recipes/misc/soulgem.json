@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "PDP",
+        "DPD",
+        "PDP"
+    ],
+    "key": {
+        "D": {
+            "type": "forge:ore_dict",
+            "ore": "nuggetDiamond"
+        },
+        "P": {
+            "item": "dungeontactics:magic_powder"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:soulgem",
+        "count": 1
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "golden_battleaxe",
+    "pattern": [
+        " IS",
+        " SI",
+        "S  "
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotGold"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:golden_battleaxe",
+        "count": 1
+    }
+}

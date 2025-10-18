@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "C",
+        "C"
+    ],
+    "key": {
+        "C": {
+	        "item": "minecraft:carpet",
+				"data" : 13
+        }
+    },
+    "result": {
+        "item": "dungeontactics:cushion_green",
+        "count": 1
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SGS",
+        "GSG",
+        "SGS"
+    ],
+    "key": {
+        "S": {
+            "item": "minecraft:string"
+        },
+        "G": {
+            "item": "dungeontactics:bomb_frag"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:bomb_frag_cluster",
+        "count": 1
+    }
+}

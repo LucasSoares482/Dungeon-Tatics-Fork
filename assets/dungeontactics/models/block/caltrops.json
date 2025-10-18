@@ -1,0 +1,191 @@
+{
+	"parent": "minecraft:block/block",
+    "textures": {
+        "particle": "dungeontactics:blocks/caltrops",
+        "texture": "dungeontactics:blocks/caltrops"
+    },
+    "elements": [
+        {
+            "name": "Cube",
+            "from": [ 7.5, 0.0, 7.5 ], 
+            "to": [ 8.5, 2.0, 8.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 5.5, 0.0, 5.5 ], 
+            "to": [ 6.5, 2.0, 6.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 9.5, 0.0, 5.5 ], 
+            "to": [ 10.5, 2.0, 6.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 9.5, 0.0, 9.5 ], 
+            "to": [ 10.5, 2.0, 10.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 5.5, 0.0, 9.5 ], 
+            "to": [ 6.5, 2.0, 10.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 3.5, 0.0, 7.5 ], 
+            "to": [ 4.5, 2.0, 8.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 3.5, 0.0, 3.5 ], 
+            "to": [ 4.5, 2.0, 4.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 7.5, 0.0, 3.5 ], 
+            "to": [ 8.5, 2.0, 4.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 11.5, 0.0, 3.5 ], 
+            "to": [ 12.5, 2.0, 4.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 11.5, 0.0, 7.5 ], 
+            "to": [ 12.5, 2.0, 8.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 11.5, 0.0, 11.5 ], 
+            "to": [ 12.5, 2.0, 12.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 7.5, 0.0, 11.5 ], 
+            "to": [ 8.5, 2.0, 12.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 1.0, 1.0, 3.0 ], "texture": "#texture" }
+            }
+        },
+        {
+            "name": "Cube",
+            "from": [ 3.5, 0.0, 11.5 ], 
+            "to": [ 4.5, 2.0, 12.5 ], 
+            "shade": false,
+            "faces": {
+                "up":		{ "uv": [ 0.0, 0.0, 1.0, 1.0 ], "texture": "#texture" },
+                "down":		{ "uv": [ 0.0, 1.0, 1.0, 2.0 ], "texture": "#texture" },
+                "north":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "south":	{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "east":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" },
+                "west":		{ "uv": [ 0.0, 0.0, 1.0, 2.0 ], "texture": "#texture" }
+            }
+        }
+    ]
+}

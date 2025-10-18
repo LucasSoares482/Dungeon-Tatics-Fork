@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "lit=false": { "model": "dungeontactics:brazier" },
+        "lit=true": { "model": "dungeontactics:brazier" }
+    }
+}

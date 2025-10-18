@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/iron_hammer_right",
+            "dungeontactics:weapons/iron_club_right",
+            "dungeontactics:weapons/iron_battleaxe_right",
+            "dungeontactics:weapons/iron_glaive",
+            "dungeontactics:weapons/iron_cutlass_right",
+            "dungeontactics:weapons/iron_knife",
+            "dungeontactics:weapons/iron_cestus",
+            "dungeontactics:weapons/iron_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/iron_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:iron_ingot"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

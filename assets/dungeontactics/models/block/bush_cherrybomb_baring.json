@@ -1,0 +1,7 @@
+{
+    "parent": "dungeontactics:block/bush_large_base",
+    "textures": {
+        "all": "dungeontactics:blocks/bush_cherrybomb_baring",
+        "particle": "dungeontactics:blocks/bush_cherrybomb_baring"
+    }
+}

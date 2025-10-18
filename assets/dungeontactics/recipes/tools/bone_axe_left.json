@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "bone_axe",
+    "pattern": [
+        "II",
+        "IS",
+        " S"
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "blockBone"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:bone_axe"
+    }
+}

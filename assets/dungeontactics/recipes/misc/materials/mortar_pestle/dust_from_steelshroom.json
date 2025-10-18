@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+		{
+			"item": "dungeontactics:mortar&pestle",
+			"data" : 32767
+		},
+        {
+            "item": "dungeontactics:mushroom_steel"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:steel_tinydust",
+        "count": 2
+    }
+}

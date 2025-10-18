@@ -1,0 +1,28 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "pistonglove",
+    "pattern": [
+        " I ",
+        "IDL",
+        " LP"
+    ],
+    "key": {
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotIron"
+        },
+        "L": {
+            "item": "minecraft:leather"
+        },
+        "D": {
+            "item": "minecraft:piston"
+        },
+        "P": {
+            "item": "minecraft:heavy_weighted_pressure_plate"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:piston_glove",
+        "count": 1
+    }
+}

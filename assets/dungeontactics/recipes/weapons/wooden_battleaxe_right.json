@@ -1,0 +1,23 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "wooden_battleaxe",
+    "pattern": [
+        " IS",
+        " SI",
+        "S  "
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "plankWood"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:wooden_battleaxe",
+        "count": 1
+    }
+}

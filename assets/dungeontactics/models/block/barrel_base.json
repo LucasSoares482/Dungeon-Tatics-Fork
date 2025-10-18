@@ -1,0 +1,48 @@
+{
+    "parent": "minecraft:block/block",
+    "ambientocclusion": false,
+    "textures": {
+        "particle": "#outerside"
+    },
+    "elements": [
+        {
+            "name": "Inner",
+            "from": [ 2.0, 0.0, 2.0 ],
+            "to": [ 14.0, 16.0, 14.0 ],
+            "faces": {
+                "down": { "texture": "innerbottom", "uv": [ 2.0, 2.0, 14.0, 14.0 ], "cullface": "down" },
+                "up": { "texture": "innertop", "uv": [ 2.0, 2.0, 14.0, 14.0 ], "cullface": "up" },
+                "north": { "texture": "innerside", "uv": [ 2.0, 0.0, 14.0, 16.0 ], "rotation": 90.0 },
+                "east": { "texture": "innerside", "uv": [ 2.0, 0.0, 14.0, 16.0 ], "rotation": 90.0 },
+                "south": { "texture": "innerside", "uv": [ 2.0, 0.0, 14.0, 16.0 ], "rotation": 90.0 },
+                "west": { "texture": "innerside", "uv": [ 2.0, 0.0, 14.0, 16.0 ], "rotation": 90.0 }
+            }
+        },
+        {
+            "name": "OuterNS",
+            "from": [ 2.0, 2.0, 1.0 ],
+            "to": [ 14.0, 14.0, 15.0 ],
+            "faces": {
+                "down": { "texture": "outertop", "uv": [ 2.0, 1.0, 14.0, 15.0 ] },
+                "up": { "texture": "outertop", "uv": [ 2.0, 1.0, 14.0, 15.0 ] },
+                "north": { "texture": "outerside", "uv": [ 2.0, 2.0, 14.0, 14.0 ] },
+                "east": { "texture": "outerside", "uv": [ 1.0, 2.0, 15.0, 14.0 ] },
+                "south": { "texture": "outerside", "uv": [ 2.0, 2.0, 14.0, 14.0 ] },
+                "west": { "texture": "outerside", "uv": [ 1.0, 2.0, 15.0, 14.0 ] }
+            }
+        },
+        {
+            "name": "OuterEW",
+            "from": [ 1.0, 2.0, 2.0 ],
+            "to": [ 15.0, 14.0, 14.0 ],
+            "faces": {
+                "down": { "texture": "outertop", "uv": [ 1.0, 2.0, 15.0, 14.0 ] },
+                "up": { "texture": "outertop", "uv": [ 1.0, 2.0, 15.0, 14.0 ] },
+                "north": { "texture": "outerside", "uv": [ 1.0, 2.0, 15.0, 14.0 ] },
+                "east": { "texture": "outerside", "uv": [ 2.0, 2.0, 14.0, 14.0 ] },
+                "south": { "texture": "outerside", "uv": [ 1.0, 2.0, 15.0, 14.0 ] },
+                "west": { "texture": "outerside", "uv": [ 2.0, 2.0, 14.0, 14.0 ] }
+            }
+        }
+    ]
+}

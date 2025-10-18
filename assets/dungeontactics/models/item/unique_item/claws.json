@@ -1,0 +1,18 @@
+{
+    "parent": "dungeontactics:item/wooden_cestus",
+    "textures": {
+        "layer0": "dungeontactics:items/unique_items/claws"
+    },
+    "display": {
+        "thirdperson_righthand": {
+            "rotation": [ -45, -90, 0 ],
+            "translation": [ 2.0, -2.0, 0 ],
+            "scale": [ 0.65, 0.65, 0.65 ]
+        },
+        "thirdperson_lefthand": {
+            "rotation": [ -45, 90, 0 ],
+            "translation": [ 2.0, -2.0, 0 ],
+            "scale": [ 0.65, 0.65, 0.65 ]
+        }
+    }
+}

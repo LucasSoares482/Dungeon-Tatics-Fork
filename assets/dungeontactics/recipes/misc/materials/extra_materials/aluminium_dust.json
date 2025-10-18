@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyAluminium"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:aluminium_dust",
+        "count": 1
+    }
+}

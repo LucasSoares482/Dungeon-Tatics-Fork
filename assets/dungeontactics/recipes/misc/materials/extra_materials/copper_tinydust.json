@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustCopper"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:copper_tinydust",
+        "count": 9
+    }
+}

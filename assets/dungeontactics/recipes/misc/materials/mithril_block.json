@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotMithril"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:mithril_block",
+        "count": 1
+    }
+}

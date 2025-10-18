@@ -1,0 +1,200 @@
+{
+	"parent": "minecraft:block/block",
+    "ambientocclusion": false,
+    "textures": {
+        "particle": "dungeontactics:blocks/radio",
+        "texture": "dungeontactics:blocks/radio"
+    },
+    "elements": [
+        {
+            "name": "Dial",
+            "from": [ 4.5, 2, 6 ], 
+            "to": [ 7.5, 5, 6 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 5, 1, 8, 4 ] },
+                "south": { "texture": "#texture", "uv": [ 5, 1, 8, 4 ] }
+            }
+        },
+        {
+            "name": "Dial",
+            "from": [ 5.5, 3, 5.5 ], 
+            "to": [ 6.5, 4, 6.5 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "east": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "south": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "west": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "up": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "down": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] }
+            }
+        },
+        {
+            "name": "Dial",
+            "from": [ 5.8, 2.2, 5.9 ], 
+            "to": [ 6.3, 3.2, 6.4 ], 
+            "rotation": { "origin": [ 6, 3.5, 6 ], "axis": "z", "angle": 45.0 },
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 14, 2, 14.5, 3 ] },
+                "east": { "texture": "#texture", "uv": [ 14, 2, 14.5, 3 ] },
+                "south": { "texture": "#texture", "uv": [ 14, 2, 14.5, 3 ] },
+                "west": { "texture": "#texture", "uv": [ 14, 2, 14.5, 3 ] },
+                "up": { "texture": "#texture", "uv": [ 14, 2, 14.5, 2.5 ] },
+                "down": { "texture": "#texture", "uv": [ 14, 2, 14.5, 2.5 ] }
+            }
+        },
+        {
+            "name": "Speaker",
+            "from": [ 8.5, 2, 6 ], 
+            "to": [ 11.5, 5, 6 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 1, 1, 4, 4 ] },
+                "south": { "texture": "#texture", "uv": [ 1, 1, 4, 4 ] }
+            }
+        },
+        {
+            "name": "Body",
+            "from": [ 4.5, 2, 10 ], 
+            "to": [ 11.5, 5, 10 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 1, 5, 8, 8 ] },
+                "south": { "texture": "#texture", "uv": [ 1, 5, 8, 8 ] }
+            }
+        },
+        {
+            "name": "Antenna",
+            "from": [ 7.5, 5, 8.5 ], 
+            "to": [ 8.5, 11, 9.5 ], 
+            "rotation": { "origin": [ 8, 8, 8 ], "axis": "z", "angle": 45.0 },
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 14, 4, 15, 10 ] },
+                "east": { "texture": "#texture", "uv": [ 14, 4, 15, 10 ] },
+                "south": { "texture": "#texture", "uv": [ 14, 4, 15, 10 ] },
+                "west": { "texture": "#texture", "uv": [ 14, 4, 15, 10 ] },
+                "up": { "texture": "#texture", "uv": [ 14, 4, 15, 5 ] },
+                "down": { "texture": "#texture", "uv": [ 14, 9, 15, 10 ] }
+            }
+        },
+        {
+            "name": "Foot",
+            "from": [ 5, 0, 9 ], 
+            "to": [ 6, 1, 10 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "east": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "south": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "west": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "down": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] }
+            }
+        },
+        {
+            "name": "Foot",
+            "from": [ 10, 0, 9 ], 
+            "to": [ 11, 1, 10 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "east": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "south": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "west": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "down": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] }
+            }
+        },
+        {
+            "name": "Foot",
+            "from": [ 5, 0, 6 ], 
+            "to": [ 6, 1, 7 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "east": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "south": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "west": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "down": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] }
+            }
+        },
+        {
+            "name": "Foot",
+            "from": [ 10, 0, 6 ], 
+            "to": [ 11, 1, 7 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "east": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "south": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "west": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] },
+                "down": { "texture": "#texture", "uv": [ 6, 2, 7, 3 ] }
+            }
+        },
+        {
+            "name": "Bevel",
+            "from": [ 3.5, 5, 5.7 ], 
+            "to": [ 12.5, 6.2, 10.3 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 10, 9, 11 ] },
+                "east": { "texture": "#texture", "uv": [ 0, 10, 4, 11 ] },
+                "south": { "texture": "#texture", "uv": [ 0, 10, 9, 11 ] },
+                "west": { "texture": "#texture", "uv": [ 0, 10, 4, 11 ] },
+                "up": { "texture": "#texture", "uv": [ 0, 10, 9, 14 ] },
+                "down": { "texture": "#texture", "uv": [ 0, 10, 9, 14 ] }
+            }
+        },
+        {
+            "name": "Bevel",
+            "from": [ 3.5, 0.8, 5.7 ], 
+            "to": [ 12.5, 2, 10.3 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 10, 9, 11 ] },
+                "east": { "texture": "#texture", "uv": [ 0, 10, 4, 11 ] },
+                "south": { "texture": "#texture", "uv": [ 0, 10, 9, 11 ] },
+                "west": { "texture": "#texture", "uv": [ 0, 10, 4, 11 ] },
+                "up": { "texture": "#texture", "uv": [ 0, 10, 9, 14 ] },
+                "down": { "texture": "#texture", "uv": [ 0, 10, 9, 14 ] }
+            }
+        },
+        {
+            "name": "Bevel",
+            "from": [ 3.3, 1, 5.7 ], 
+            "to": [ 4.5, 6, 10.3 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 10, 1, 15 ] },
+                "east": { "texture": "#texture", "uv": [ 0, 10, 4, 15 ] },
+                "south": { "texture": "#texture", "uv": [ 0, 10, 1, 15 ] },
+                "west": { "texture": "#texture", "uv": [ 0, 10, 4, 15 ] },
+                "up": { "texture": "#texture", "uv": [ 0, 10, 1, 14 ] },
+                "down": { "texture": "#texture", "uv": [ 0, 10, 1, 14 ] }
+            }
+        },
+        {
+            "name": "Bevel",
+            "from": [ 11.5, 1, 5.7 ], 
+            "to": [ 12.7, 6, 10.3 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 10, 1, 15 ] },
+                "east": { "texture": "#texture", "uv": [ 0, 10, 4, 15 ] },
+                "south": { "texture": "#texture", "uv": [ 0, 10, 1, 15 ] },
+                "west": { "texture": "#texture", "uv": [ 0, 10, 4, 15 ] },
+                "up": { "texture": "#texture", "uv": [ 0, 10, 1, 14 ] },
+                "down": { "texture": "#texture", "uv": [ 0, 10, 1, 14 ] }
+            }
+        },
+        {
+            "name": "Bevel",
+            "from": [ 7.5, 2, 5.7 ], 
+            "to": [ 8.5, 5, 6.7 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] },
+                "east": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] },
+                "south": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] },
+                "west": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] }
+            }
+        },
+        {
+            "name": "Bevel",
+            "from": [ 9.5, 2, 5.7 ], 
+            "to": [ 10.5, 5, 6.7 ], 
+            "faces": {
+                "north": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] },
+                "east": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] },
+                "south": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] },
+                "west": { "texture": "#texture", "uv": [ 0, 10, 1, 13 ] }
+            }
+        }
+    ]
+}

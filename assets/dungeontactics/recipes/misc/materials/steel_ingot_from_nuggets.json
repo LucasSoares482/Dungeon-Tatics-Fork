@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetSteel"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:steel_ingot",
+        "count": 1
+    }
+}

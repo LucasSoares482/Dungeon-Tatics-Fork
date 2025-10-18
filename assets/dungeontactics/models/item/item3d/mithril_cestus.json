@@ -1,0 +1,7 @@
+{
+    "parent": "dungeontactics:item/item3d/wooden_cestus",
+    "textures": {
+        "guard": "dungeontactics:blocks/mithril_block",
+        "handle": "minecraft:blocks/planks_oak"
+    }
+}

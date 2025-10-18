@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_cutlass",
+    "textures": {
+        "layer0": "dungeontactics:items/master_weapons/master_cutlass_pierce"
+    }
+}

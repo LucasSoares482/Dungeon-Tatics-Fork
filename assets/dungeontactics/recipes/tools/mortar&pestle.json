@@ -1,0 +1,25 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " S ",
+        "CFC",
+        " C "
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "F": {
+            "type": "forge:ore_dict",
+            "ore": "dustFlint"
+        },
+        "C": {
+            "type": "forge:ore_dict",
+            "ore": "cobblestone"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:mortar&pestle"
+    }
+}

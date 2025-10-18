@@ -1,0 +1,156 @@
+{
+    "parent": "dungeontactics:item/item3d/3d_handheld",
+    "textures": {
+        "blade": "minecraft:blocks/planks_oak",
+        "handle": "minecraft:blocks/planks_oak",
+        "pommel": "minecraft:blocks/planks_oak"
+    },
+    "elements": [
+        {
+            "name": "Blade",
+            "from": [ 7.5, 15, 7.6 ], 
+            "to": [ 8.5, 16, 8.4 ], 
+            "faces": {
+                "north": { "texture": "#blade", "uv": [ 8, 1, 9, 2 ] },
+                "east": { "texture": "#blade", "uv": [ 8, 1, 8.8, 2 ] },
+                "south": { "texture": "#blade", "uv": [ 8, 1, 9, 2 ] },
+                "west": { "texture": "#blade", "uv": [ 8, 1, 8.8, 2 ] },
+                "up": { "texture": "#blade", "uv": [ 8, 1, 9, 1.8 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 6.8, 14, 7.6 ], 
+            "to": [ 9.2, 15, 8.4 ], 
+            "faces": {
+                "north": { "texture": "#blade", "uv": [ 7, 1, 9.4, 2 ] },
+                "east": { "texture": "#blade", "uv": [ 8, 1, 8.8, 2 ] },
+                "south": { "texture": "#blade", "uv": [ 7, 1, 9.4, 2 ] },
+                "west": { "texture": "#blade", "uv": [ 8, 1, 8.8, 2 ] },
+                "up": { "texture": "#blade", "uv": [ 7, 1, 9.4, 1.8 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 6.5, 4, 7.5 ], 
+            "to": [ 9.5, 14, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#blade", "uv": [ 7, 1, 10, 11 ] },
+                "east": { "texture": "#blade", "uv": [ 8, 1, 9, 11 ] },
+                "south": { "texture": "#blade", "uv": [ 7, 1, 10, 11 ] },
+                "west": { "texture": "#blade", "uv": [ 8, 1, 9, 11 ] },
+                "up": { "texture": "#blade", "uv": [ 7, 1, 10, 2 ] },
+                "down": { "texture": "#blade", "uv": [ 7, 1, 10, 2 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 7.5, 4, 7.2 ], 
+            "to": [ 8.5, 14.7, 8.8 ], 
+            "faces": {
+                "north": { "texture": "#blade", "uv": [ 7, 1, 8, 11.7 ] },
+                "east": { "texture": "#blade", "uv": [ 8, 1, 9.6, 11.7 ] },
+                "south": { "texture": "#blade", "uv": [ 7, 1, 8, 11.7 ] },
+                "west": { "texture": "#blade", "uv": [ 8, 1, 9.6, 11.7 ] },
+                "up": { "texture": "#blade", "uv": [ 7, 1, 8, 2.6 ] },
+                "down": { "texture": "#blade", "uv": [ 7, 1, 8, 2.6 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 5.5, 3, 7.2 ], 
+            "to": [ 10.5, 4, 8 ], 
+            "faces": {
+                "north": { "texture": "#pommel", "uv": [ 0, 0, 5, 1 ] },
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 5, 0.8 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 5, 0.8 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 5.5, 3, 8 ], 
+            "to": [ 10.5, 4, 8.8 ], 
+            "faces": {
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "south": { "texture": "#pommel", "uv": [ 0, 0, 5, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 5, 0.8 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 5, 0.8 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 3.5, 4, 7.2 ], 
+            "to": [ 5.5, 5, 8 ], 
+            "faces": {
+                "north": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 3.5, 4, 8 ], 
+            "to": [ 5.5, 5, 8.8 ], 
+            "faces": {
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "south": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 10.5, 4, 8 ], 
+            "to": [ 12.5, 5, 8.8 ], 
+            "faces": {
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "south": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] }
+            }
+        },
+        {
+            "name": "Hilt",
+            "from": [ 10.5, 4, 7.2 ], 
+            "to": [ 12.5, 5, 8 ], 
+            "faces": {
+                "north": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 0.8, 1 ] },
+                "up": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 2, 0.8 ] }
+            }
+        },
+        {
+            "name": "Handle",
+            "from": [ 7, 0, 7.5 ], 
+            "to": [ 9, 3, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#handle", "uv": [ 7, 6, 9, 9 ] },
+                "east": { "texture": "#handle", "uv": [ 7, 6, 8, 9 ] },
+                "south": { "texture": "#handle", "uv": [ 7, 6, 9, 9 ] },
+                "west": { "texture": "#handle", "uv": [ 7, 6, 8, 9 ] },
+                "up": { "texture": "#handle", "uv": [ 7, 7, 9, 8 ] }
+            }
+        },
+        {
+            "name": "Pommel",
+            "from": [ 7, -1, 7.5 ], 
+            "to": [ 9, 0, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "east": { "texture": "#pommel", "uv": [ 0, 0, 1, 1 ] },
+                "south": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] },
+                "west": { "texture": "#pommel", "uv": [ 0, 0, 1, 1 ] },
+                "down": { "texture": "#pommel", "uv": [ 0, 0, 2, 1 ] }
+            }
+        }
+    ]
+}

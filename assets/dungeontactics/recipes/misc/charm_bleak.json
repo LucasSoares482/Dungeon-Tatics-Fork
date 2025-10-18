@@ -1,0 +1,36 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "dungeontactics:charm_toxic"
+        },
+        {
+            "item": "dungeontactics:charm_sapping"
+        },
+        {
+            "item": "dungeontactics:charm_heavy"
+        },
+        {
+            "item": "dungeontactics:charm_emaciated"
+        },
+        {
+            "item": "dungeontactics:charm_unintelligible"
+        },
+        {
+            "item": "dungeontactics:charm_darkened"
+        },
+        {
+            "item": "dungeontactics:charm_famine"
+        },
+        {
+            "item": "dungeontactics:charm_barren"
+        },
+        {
+            "item": "dungeontactics:charm_searing"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:charm_bleak",
+        "count": 1
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "variants": {
+        "facing=up,powered=false":    { "model": "dungeontactics:grinder_block_unpowered_vertical" },
+        "facing=down,powered=false":  { "model": "dungeontactics:grinder_block_unpowered_vertical", "x": 180 },
+        "facing=north,powered=false": { "model": "dungeontactics:grinder_block_unpowered" },
+        "facing=south,powered=false": { "model": "dungeontactics:grinder_block_unpowered", "y": 180 },
+        "facing=east,powered=false":  { "model": "dungeontactics:grinder_block_unpowered", "y": 90 },
+        "facing=west,powered=false":  { "model": "dungeontactics:grinder_block_unpowered", "y": 270 },
+        "facing=up,powered=true":     { "model": "dungeontactics:grinder_block_powered_vertical" },
+        "facing=down,powered=true":   { "model": "dungeontactics:grinder_block_powered_vertical", "x": 180 },
+        "facing=north,powered=true":  { "model": "dungeontactics:grinder_block_powered" },
+        "facing=south,powered=true":  { "model": "dungeontactics:grinder_block_powered", "y": 180 },
+        "facing=east,powered=true":   { "model": "dungeontactics:grinder_block_powered", "y": 90 },
+        "facing=west,powered=true":   { "model": "dungeontactics:grinder_block_powered", "y": 270 }
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_knife",
+    "textures": {
+        "layer0": "dungeontactics:items/master_weapons/master_knife_smokebomb"
+    }
+}

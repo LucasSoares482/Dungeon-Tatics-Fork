@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinySilver"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:silver_dust",
+        "count": 1
+    }
+}

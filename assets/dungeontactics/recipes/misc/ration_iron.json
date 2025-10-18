@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetIron"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetIron"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "nuggetIron"
+        },
+        {
+            "item": "dungeontactics:ration_standard"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:ration_iron",
+        "count": 1
+    }
+}

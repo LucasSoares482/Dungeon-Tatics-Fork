@@ -1,0 +1,19 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " W ",
+        "WFW",
+        " W "
+    ],
+    "key": {
+        "W": {
+            "item": "minecraft:web"
+        },
+        "F": {
+            "item": "dungeontactics:flower_ailment"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:wither_web"
+    }
+}

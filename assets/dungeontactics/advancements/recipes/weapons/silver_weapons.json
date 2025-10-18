@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/silver_hammer_right",
+            "dungeontactics:weapons/silver_club_right",
+            "dungeontactics:weapons/silver_battleaxe_right",
+            "dungeontactics:weapons/silver_glaive",
+            "dungeontactics:weapons/silver_cutlass_right",
+            "dungeontactics:weapons/silver_knife",
+            "dungeontactics:weapons/silver_cestus",
+            "dungeontactics:weapons/silver_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/silver_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:silver_ingot"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyPlatinum"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:platinum_dust",
+        "count": 1
+    }
+}

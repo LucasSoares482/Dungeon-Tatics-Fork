@@ -1,0 +1,97 @@
+{
+    "display": {
+        "icon": {
+            "item": "dungeontactics:bag_ore"
+        },
+        "title": {
+            "translate": "advancements.dungeoneering.getlootbag.title"
+        },
+        "description": {
+            "translate": "advancements.dungeoneering.getlootbag.description"
+        }
+    },
+    "parent": "dungeontactics:dungeoneering/root",
+    "criteria": {
+        "food": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bag_food"
+                    }
+                ]
+            }
+        },
+        "ore": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bag_ore"
+                    }
+                ]
+            }
+        },
+        "tool": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bag_tool"
+                    }
+                ]
+            }
+        },
+        "book": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bag_book"
+                    }
+                ]
+            }
+        },
+        "quiver": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bag_quiver"
+                    }
+                ]
+            }
+        },
+        "potion": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bag_potion"
+                    }
+                ]
+            }
+        },
+        "record": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "dungeontactics:bag_record"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "food",
+            "ore",
+            "tool",
+            "book",
+            "quiver",
+            "potion",
+            "record"
+        ]
+    ]
+}

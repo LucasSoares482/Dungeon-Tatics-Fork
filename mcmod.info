@@ -1,0 +1,17 @@
+[
+	{
+		"modid":		"dungeontactics",
+		"name":			"DungeonTactics",
+		"description":	"Some handy tools for the avid adventurer",
+		"version":		"DT-0.16.9",
+        "mcversion":    "1.12.2",
+        "forgeversion": "14.23.5.2838",
+		"url": 			"https://minecraft.curseforge.com/projects/dungeon-tactics",
+		"updateUrl": 	"",
+		"authorList":   ["PegBeard"],
+		"credits": 		"I worked on this mostly alone, but I would like to thank the people that unstuck me once or twice and thanks to i_Jedi and YawningNeko for helping me test. Credit to The_Whapow for Amethyst, Emerald, Crystal, and Topaz weapon textures",
+		"logoFile": 	"assets/dungeontactics/textures/gui/logo.png",
+		"screenshots":  [ ],
+		"dependencies": [ ]
+	}
+]

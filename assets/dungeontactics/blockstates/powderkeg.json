@@ -1,0 +1,6 @@
+{
+    "variants": {
+        "explode=false": { "model": "dungeontactics:powderkeg" },
+        "explode=true": { "model": "dungeontactics:powderkeg" }
+    }
+}

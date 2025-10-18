@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTungsten"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:tungsten_dust",
+        "count": 1
+    }
+}

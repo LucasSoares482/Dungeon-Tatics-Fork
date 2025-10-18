@@ -1,0 +1,21 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "I",
+        "I",
+        "S"
+    ],
+    "key": {
+        "S": {
+            "item": "dungeontactics:sharp_stick"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "blockBone"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:bone_glaive",
+        "count": 1
+    }
+}

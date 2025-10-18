@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/bomb_pyro",
+    "textures": {
+        "layer0": "dungeontactics:misc/samhain/pumpkin_pyro"
+    }
+}

@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/potshot",
+    "textures": {
+        "layer0": "dungeontactics:items/potshot_firing"
+    }
+}

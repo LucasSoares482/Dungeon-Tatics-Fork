@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "WWW",
+        "S S",
+        "S S"
+    ],
+    "key": {
+        "W": {
+            "type": "forge:ore_dict",
+            "ore": "slabWood"
+        },
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:wooden_table",
+        "count": 2
+    }
+}

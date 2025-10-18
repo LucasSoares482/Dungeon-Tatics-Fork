@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "group": "potshot",
+    "pattern": [
+        "C  ",
+        " PR",
+        " TW"
+    ],
+    "key": {
+        "C": {
+            "item": "minecraft:cauldron"
+        },
+        "P": {
+            "item": "minecraft:piston"
+        },
+        "R": {
+            "item": "minecraft:redstone_torch"
+        },
+        "T": {
+            "item": "minecraft:tripwire_hook"
+        },
+        "W": {
+            "type": "forge:ore_dict",
+            "ore": "plankWood"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:potshot",
+        "count": 1
+    }
+}

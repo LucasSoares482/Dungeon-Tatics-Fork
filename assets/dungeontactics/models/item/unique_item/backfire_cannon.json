@@ -1,0 +1,15 @@
+{
+    "parent": "dungeontactics:item/potshot",
+    "textures": {
+         "layer0": "dungeontactics:items/unique_items/backfire_cannon_ready"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "pulling": 1,
+                "pull": 0.15
+            },
+            "model": "dungeontactics:item/unique_item/backfire_cannon_firing"
+        }
+    ]
+}

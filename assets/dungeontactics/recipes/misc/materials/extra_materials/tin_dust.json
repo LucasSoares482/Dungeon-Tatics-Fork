@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyTin"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:tin_dust",
+        "count": 1
+    }
+}

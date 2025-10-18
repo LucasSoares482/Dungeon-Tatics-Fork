@@ -1,0 +1,20 @@
+{
+    "variants": {
+        "lavalevel=0,waterlevel=0": { "model": "dungeontactics:alchemical_cauldron_empty" },
+        "lavalevel=0,waterlevel=1": { "model": "dungeontactics:alchemical_cauldron_water1" },
+        "lavalevel=0,waterlevel=2": { "model": "dungeontactics:alchemical_cauldron_water2" },
+        "lavalevel=0,waterlevel=3": { "model": "dungeontactics:alchemical_cauldron_water3" },
+        "lavalevel=1,waterlevel=0": { "model": "dungeontactics:alchemical_cauldron_lava1" },
+        "lavalevel=2,waterlevel=0": { "model": "dungeontactics:alchemical_cauldron_lava2" },
+        "lavalevel=3,waterlevel=0": { "model": "dungeontactics:alchemical_cauldron_lava3" },
+        "lavalevel=1,waterlevel=1": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=1,waterlevel=2": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=1,waterlevel=3": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=2,waterlevel=1": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=2,waterlevel=2": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=2,waterlevel=3": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=3,waterlevel=1": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=3,waterlevel=2": { "model": "dungeontactics:alchemical_cauldron_obsidian" },
+        "lavalevel=3,waterlevel=3": { "model": "dungeontactics:alchemical_cauldron_obsidian" }
+    }
+}

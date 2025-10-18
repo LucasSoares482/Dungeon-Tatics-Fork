@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "group": "convenienceSticks",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "treeSapling"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "treeSapling"
+        }
+    ],
+    "result": {
+        "item": "minecraft:stick",
+        "count": 2
+    }
+}

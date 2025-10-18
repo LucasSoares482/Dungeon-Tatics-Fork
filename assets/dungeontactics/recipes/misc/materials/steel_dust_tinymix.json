@@ -1,0 +1,29 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "ingotIron"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCoal"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCoal"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCoal"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyCoal"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:steel_dust",
+        "count": 1
+    }
+}

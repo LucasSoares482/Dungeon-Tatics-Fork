@@ -1,0 +1,14 @@
+{
+    "parent": "dungeontactics:item/stone_shield",
+    "textures": {
+        "layer0": "dungeontactics:items/steel_shield"
+    },
+    "overrides": [
+        {
+            "predicate": {
+                "blocking": 1
+            },
+            "model": "dungeontactics:item/steel_shield_blocking"
+        }
+    ]
+}

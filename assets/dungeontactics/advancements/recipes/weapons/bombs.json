@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/bomb_frag",
+            "dungeontactics:weapons/bomb_frag_cluster",
+            "dungeontactics:weapons/bomb_cryo",
+            "dungeontactics:weapons/bomb_cryo_cluster",
+            "dungeontactics:weapons/bomb_porting",
+            "dungeontactics:weapons/bomb_porting_cluster",
+            "dungeontactics:weapons/bomb_pyro",
+            "dungeontactics:weapons/bomb_pyro_cluster"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/bomb_frag"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:gunpowder"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

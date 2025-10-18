@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "SMS",
+        "PPP",
+        "SMS"
+    ],
+    "key": {
+        "S": {
+            "type": "forge:ore_dict",
+            "ore": "stickWood"
+        },
+        "P": {
+            "item": "minecraft:paper"
+        },
+        "M": {
+            "item": "dungeontactics:magic_powder"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:magic_scroll",
+        "count": 1
+    }
+}

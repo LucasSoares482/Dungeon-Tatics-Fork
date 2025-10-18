@@ -1,0 +1,26 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "CDC",
+        "DRD",
+        "CDC"
+    ],
+    "key": {
+        "C": {
+            "type": "forge:ore_dict",
+            "ore": "cobblestone"
+        },
+        "D": {
+            "type": "forge:ore_dict",
+            "ore": "nuggetDiamond"
+        },
+        "R": {
+            "type": "forge:ore_dict",
+            "ore": "blockRedstone"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:grinder_block",
+        "count": 1
+    }
+}

@@ -1,0 +1,45 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "dustTinyLead"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:lead_dust",
+        "count": 1
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/diamond_hammer_right",
+            "dungeontactics:weapons/diamond_club_right",
+            "dungeontactics:weapons/diamond_battleaxe_right",
+            "dungeontactics:weapons/diamond_glaive",
+            "dungeontactics:weapons/diamond_cutlass_right",
+            "dungeontactics:weapons/diamond_knife",
+            "dungeontactics:weapons/diamond_cestus",
+            "dungeontactics:weapons/diamond_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/diamond_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:diamond"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

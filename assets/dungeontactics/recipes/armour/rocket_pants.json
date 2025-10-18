@@ -1,0 +1,32 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "RBR",
+        "FAF",
+        "FIF"
+    ],
+    "key": {
+        "A": {
+            "item": "minecraft:leather_leggings",
+            "data": 32767
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "ingotIron"
+        },
+        "R": {
+            "type": "forge:ore_dict",
+            "ore": "dustRedstone"
+        },
+        "B": {
+            "item": "minecraft:stone_button"
+        },
+        "F": {
+            "item": "minecraft:fireworks"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:rocket_pants",
+        "count": 1
+    }
+}

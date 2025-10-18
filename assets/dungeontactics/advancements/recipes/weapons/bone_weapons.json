@@ -1,0 +1,39 @@
+{
+    "parent": "minecraft:recipes/root",
+    "rewards": {
+        "recipes": [
+            "dungeontactics:weapons/bone_hammer_right",
+            "dungeontactics:weapons/bone_club_right",
+            "dungeontactics:weapons/bone_battleaxe_right",
+            "dungeontactics:weapons/bone_glaive",
+            "dungeontactics:weapons/bone_cutlass_right",
+            "dungeontactics:weapons/bone_knife",
+            "dungeontactics:weapons/bone_cestus",
+            "dungeontactics:weapons/bone_shield"
+        ]
+    },
+    "criteria": {
+        "has_recipe": {
+            "trigger": "minecraft:recipe_unlocked",
+            "conditions": {
+                "recipe": "dungeontactics:weapons/bone_knife"
+            }
+        },
+        "has_item": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "item": "minecraft:bone_block"
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "has_item",
+            "has_recipe"
+        ]
+    ]
+}

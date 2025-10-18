@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:item/wooden_cestus",
+    "textures": {
+        "layer0": "dungeontactics:items/master_weapons/master_cestus_roar"
+    }
+}

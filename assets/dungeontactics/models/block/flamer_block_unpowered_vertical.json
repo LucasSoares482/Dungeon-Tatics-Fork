@@ -1,0 +1,7 @@
+{
+    "parent": "block/orientable_vertical",
+    "textures": {
+        "front": "dungeontactics:blocks/flamer_block_face_unpowered",
+        "side": "blocks/furnace_top"
+    }
+}

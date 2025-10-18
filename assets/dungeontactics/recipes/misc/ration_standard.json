@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        {
+            "item": "minecraft:sugar"
+        },
+        {
+            "item": "minecraft:rotten_flesh"
+        },
+        {
+            "item": "minecraft:rotten_flesh"
+        },
+        {
+            "type": "forge:ore_dict",
+            "ore": "bone"
+        }
+    ],
+    "result": {
+        "item": "dungeontactics:ration_standard",
+        "count": 1
+    }
+}

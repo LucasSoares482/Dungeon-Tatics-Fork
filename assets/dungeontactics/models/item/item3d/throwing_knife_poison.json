@@ -1,0 +1,81 @@
+{
+    "parent": "dungeontactics:item/item3d/throwing_knife",
+    "textures": {
+        "throwing_knives": "dungeontactics:items/items3d/throwing_knives"
+    },
+    "elements": [
+        {
+            "name": "Blade",
+            "from": [ 7.5, 12, 7.7 ], 
+            "to": [ 8.5, 13, 8.3 ], 
+            "faces": {
+                "north": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 1 ] },
+                "east": { "texture": "#throwing_knives", "uv": [ 3, 0, 3.6, 1 ] },
+                "south": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 1 ] },
+                "west": { "texture": "#throwing_knives", "uv": [ 3, 0, 3.6, 1 ] },
+                "up": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 0.6 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 7.5, 7, 7.5 ], 
+            "to": [ 8.5, 12, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "east": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "south": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "west": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "up": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 1 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 8.5, 7, 7.7 ], 
+            "to": [ 9.5, 12, 8.3 ], 
+            "faces": {
+                "north": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "east": { "texture": "#throwing_knives", "uv": [ 3, 0, 3.6, 5 ] },
+                "south": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "up": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 0.6 ] },
+                "down": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 0.6 ] }
+            }
+        },
+        {
+            "name": "Blade",
+            "from": [ 6.5, 7, 7.7 ], 
+            "to": [ 7.5, 12, 8.3 ], 
+            "faces": {
+                "north": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "south": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 5 ] },
+                "west": { "texture": "#throwing_knives", "uv": [ 3, 0, 3.6, 5 ] },
+                "up": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 0.6 ] },
+                "down": { "texture": "#throwing_knives", "uv": [ 3, 0, 4, 0.6 ] }
+            }
+        },
+        {
+            "name": "Handle",
+            "from": [ 7, 5, 7.5 ], 
+            "to": [ 9, 7, 8.5 ], 
+            "faces": {
+                "north": { "texture": "#throwing_knives", "uv": [ 1, 7, 3, 9 ] },
+                "east": { "texture": "#throwing_knives", "uv": [ 2, 7, 3, 9 ] },
+                "south": { "texture": "#throwing_knives", "uv": [ 1, 7, 3, 9 ] },
+                "west": { "texture": "#throwing_knives", "uv": [ 1, 7, 2, 9 ] },
+                "up": { "texture": "#throwing_knives", "uv": [ 1, 7, 3, 8 ] },
+                "down": { "texture": "#throwing_knives", "uv": [ 1, 8, 3, 9 ] }
+            }
+        },
+        {
+            "name": "Handle",
+            "from": [ 7.2, 4, 7.7 ], 
+            "to": [ 8.8, 5, 8.3 ], 
+            "faces": {
+                "north": { "texture": "#throwing_knives", "uv": [ 1, 10, 2.6, 11 ] },
+                "east": { "texture": "#throwing_knives", "uv": [ 1, 10, 1.6, 11 ] },
+                "south": { "texture": "#throwing_knives", "uv": [ 1, 10, 2.6, 11 ] },
+                "west": { "texture": "#throwing_knives", "uv": [ 1, 10, 1.6, 11 ] },
+                "down": { "texture": "#throwing_knives", "uv": [ 1, 10, 2.6, 10.6 ] }
+            }
+        }
+    ]
+}

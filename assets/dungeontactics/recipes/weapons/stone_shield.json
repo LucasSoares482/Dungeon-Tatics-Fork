@@ -1,0 +1,22 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        " I ",
+        "IRI",
+        " I "
+    ],
+    "key": {
+        "R": {
+            "type": "forge:ore_dict",
+            "ore": "plankWood"
+        },
+        "I": {
+            "type": "forge:ore_dict",
+            "ore": "cobblestone"
+        }
+    },
+    "result": {
+        "item": "dungeontactics:stone_shield",
+        "count": 1
+    }
+}

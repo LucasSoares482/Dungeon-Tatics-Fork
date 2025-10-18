@@ -1,0 +1,6 @@
+{
+    "parent": "dungeontactics:block/trap_base",
+    "textures": {
+        "texture": "dungeontactics:blocks/trap_spectral_set"
+    }
+}
